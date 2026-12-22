@@ -20,8 +20,15 @@
   var G = C.gara || null; /* modalità gara: nome, punti, classifica del giorno */
   var LB_KEY = G ? (G.chiave || "trono-classifica:" + location.pathname) : null;
   function oggi() { var d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
-  function leggiLB() { try { return JSON.parse(localStorage.getItem(LB_KEY)) || []; } catch (e) { return []; } }
-  function scriviLB(a) { try { localStorage.setItem(LB_KEY, JSON.stringify(a.slice(-500))); return true; } catch (e) { return false; } }
+  var MEM = window.TronoMemoria || null; /* memoria a scadenza (1 ora, solo nella scheda aperta) */
+  var TRIVIA = !!(G && G.trivia);
+  var LB_MEM = []; /* senza memoria a scadenza la classifica vive solo finché la pagina è aperta */
+  function leggiLB() { return MEM ? (MEM.get(LB_KEY) || []) : LB_MEM; }
+  function scriviLB(a) { if (MEM) return MEM.set(LB_KEY, a.slice(-200)); LB_MEM = a.slice(-200); return true; }
+  var ANIM = ["Falco", "Lupo", "Delfino", "Gufo", "Riccio", "Koala", "Panda", "Gatto", "Leone", "Ghepardo", "Pinguino", "Castoro", "Fenicottero", "Camaleonte", "Scoiattolo", "Tasso", "Cervo", "Orso"];
+  var AGG = ["Rapido", "Saggio", "Prudente", "Attento", "Coraggioso", "Curioso", "Sveglio", "Tranquillo", "Brillante", "Vigile", "Accorto", "Previdente"];
+  function nomeCasuale() { return ANIM[Math.floor(Math.random() * ANIM.length)] + " " + AGG[Math.floor(Math.random() * AGG.length)] + " " + (10 + Math.floor(Math.random() * 90)); }
+  var puntiTot = 0, tDom = 0;
   function classificaOggi() { return leggiLB().filter(function (e) { return e.g === oggi(); }).sort(function (a, b) { return b.p - a.p || a.t - b.t; }).slice(0, 10); }
   function disegnaLB(box, mio) {
     box.innerHTML = "";
@@ -93,17 +100,24 @@
           '<div class="tq-chip"><b id="cS"></b><span>soglia</span></div>' +
         '</div>' +
         '<ul class="tq-how">' +
-          '<li>Le domande sono estratte a caso: ogni prova è diversa.</li>' +
-          '<li>Tocca la risposta: vedi subito se è giusta e dopo un secondo passi alla domanda successiva.</li>' +
-          '<li>Alla fine trovi il punteggio e il riepilogo degli errori con le spiegazioni.</li>' +
+          (TRIVIA
+            ? '<li>Le domande sono estratte a caso: ogni partita è diversa.</li>' +
+              '<li>Ogni risposta giusta vale da 50 a 100 punti: più rispondi in fretta, più punti prendi. Le sbagliate valgono 0.</li>' +
+              '<li>Alla fine trovi i punti, la classifica e le spiegazioni degli errori.</li>' +
+              '<li>🔒 Nessun dato viene registrato né inviato: soprannome e punteggi restano solo su questo telefono e si cancellano da soli dopo 1 ora, o subito quando chiudi la pagina.</li>'
+            : '<li>Le domande sono estratte a caso: ogni prova è diversa.</li>' +
+              '<li>Tocca la risposta: vedi subito se è giusta e dopo un secondo passi alla domanda successiva.</li>' +
+              '<li>Alla fine trovi il punteggio e il riepilogo degli errori con le spiegazioni.</li>') +
         '</ul>' +
         (C.argomenti ? '<div class="tq-arg"><p class="tq-links-tit">🎯 Su cosa vuoi esercitarti?</p><div class="tq-arg-list" id="argList"></div></div>' : '') +
         '<div class="tq-links" id="links"></div>' +
         '<div class="tq-legal" role="note"><strong>⚖️ Avviso legale — Riproduzione vietata</strong><p id="legal"></p></div>' +
         '<div class="tq-note" id="note"></div>' +
-        (G ? '<label class="tq-name"><span>👤 Il tuo nome (comparirà in classifica)</span><input type="text" id="pName" maxlength="24" autocomplete="off" placeholder="Nome e cognome"></label>' : '') +
+        (G ? (TRIVIA
+          ? '<label class="tq-name"><span>👤 Il tuo soprannome in classifica: tieni quello casuale o scrivine uno tuo (niente nome e cognome)</span><span style="display:flex;gap:8px"><input type="text" id="pName" maxlength="24" autocomplete="off" style="flex:1;min-width:0;width:100%"><button type="button" class="tq-btn ghost" id="bDado" style="width:auto;min-width:64px;margin:0" aria-label="Un altro soprannome casuale">🎲</button></span></label>'
+          : '<label class="tq-name"><span>👤 Il tuo nome (comparirà in classifica)</span><input type="text" id="pName" maxlength="24" autocomplete="off" placeholder="Nome e cognome"></label>') : '') +
         '<label class="tq-accept"><input type="checkbox" id="accept"> <span>Ho letto l\'avviso legale e mi impegno a usare il test solo per la mia formazione personale.</span></label>' +
-        '<button class="tq-btn" id="bStart" disabled>Inizia il test</button>' +
+        '<button class="tq-btn" id="bStart" disabled>' + (TRIVIA ? 'Inizia la trivia' : 'Inizia il test') + '</button>' +
         '<a class="tq-btn ghost tq-mt hidden" id="bTeoria">📖 Studia la teoria</a>' +
       '</div></section>' +
 
@@ -130,7 +144,7 @@
           (LIV ? '<div class="tq-lvstats" id="lvStats"></div>' : '') +
           '<div class="tq-btns"><button class="tq-btn" id="bAgain">Nuovo test</button><button class="tq-btn ghost" id="bHome">Torna all\'inizio</button></div>' +
         '</div>' +
-        (G ? '<div class="tq-card"><h2>🏆 Classifica di oggi</h2><p class="tq-sub" id="lbNote"></p><div id="lb"></div></div>' : '') +
+        (G ? '<div class="tq-card"><h2>🏆 ' + (TRIVIA ? 'Classifica' : 'Classifica di oggi') + '</h2><p class="tq-sub" id="lbNote"></p><div id="lb"></div></div>' : '') +
         '<div class="tq-card"><h2>Riepilogo delle risposte</h2>' +
           '<div class="tq-filter"><button id="fKo" class="on">Solo errori</button><button id="fAll">Tutte</button></div>' +
           '<ul class="tq-review" id="review"></ul></div>' +
@@ -194,6 +208,11 @@
     var okNome = !G || $("#pName").value.trim().length >= 2;
     $("#bStart").disabled = !($("#accept").checked && okNome);
   }
+  if (TRIVIA) {
+    var nIn = $("#pName");
+    nIn.value = (MEM && MEM.get("soprannome")) || nomeCasuale();
+    $("#bDado").addEventListener("click", function () { nIn.value = nomeCasuale(); abilita(); });
+  }
   $("#accept").addEventListener("change", abilita);
   if (G) $("#pName").addEventListener("input", abilita);
   $("#bStart").addEventListener("click", avvia);
@@ -238,12 +257,19 @@
         scelte = scelte.concat(mescola(pool.filter(function (q) { return q.l === k; })).slice(0, LIV[k].n));
       });
     } else scelte = mescola(pool).slice(0, N);
-    domande = scelte.map(function (q) {
-      var opz = q.r.map(function (t, k) { return { t: t, giusta: k === 0 }; });
-      return { d: q.d, s: q.s, rif: q.rif, l: q.l, opz: mescola(opz) };
+    /* posizione della risposta giusta distribuita in modo uniforme: A, B, C e D circa il 25% ciascuna */
+    var posti = mescola(scelte.map(function (q, n) { return n % 4; }));
+    domande = scelte.map(function (q, n) {
+      var giusta = { t: q.r[0], giusta: true };
+      var errate = mescola(q.r.slice(1).map(function (t) { return { t: t, giusta: false }; }));
+      var opz;
+      if (q.r.length === 4) { opz = errate.slice(); opz.splice(posti[n], 0, giusta); }
+      else opz = mescola([giusta].concat(errate));
+      return { d: q.d, s: q.s, rif: q.rif, l: q.l, opz: opz };
     });
     if (G && $("#pName").value.trim().length < 2) { mostra("sStart"); $("#pName").focus(); return; }
-    i = 0; risposte = []; scaduto = false; attivo = true;
+    if (TRIVIA && MEM) MEM.set("soprannome", $("#pName").value.trim().slice(0, 24));
+    i = 0; risposte = []; scaduto = false; attivo = true; puntiTot = 0;
     inizio = Date.now(); fine = inizio + MINUTI * 60000;
     clearInterval(tick); clearTimeout(passo); tick = setInterval(aggiornaTimer, 500); aggiornaTimer();
     mostra("sQuiz"); disegna();
@@ -269,10 +295,11 @@
       b.type = "button";
       b.appendChild(el("span", "k", LETTERE[k]));
       b.appendChild(el("span", "", o.t));
-      b.addEventListener("click", function () { scegli(k); });
+      b.addEventListener("click", function () { b.blur(); scegli(k); });
       box.appendChild(b);
     });
     $("#fb").className = "tq-fb tq-fb-mini hidden";
+    tDom = Date.now();
   }
 
   function scegli(k) {
@@ -289,7 +316,9 @@
     var ok = k === giusta;
     var fb = $("#fb");
     fb.className = "tq-fb tq-fb-mini " + (ok ? "ok" : "ko");
-    fb.textContent = ok ? "✓ Corretta" : "✗ Errata — la giusta è la " + LETTERE[giusta];
+    var guadagno = 0;
+    if (TRIVIA && ok) { guadagno = Math.round(50 + Math.max(0, 50 - (Date.now() - tDom) / 1000 * 2.5)); puntiTot += guadagno; }
+    fb.textContent = ok ? "✓ Corretta" + (TRIVIA ? " · +" + guadagno + " punti" : "") : "✗ Errata — la giusta è la " + LETTERE[giusta];
     $("#prog").style.width = ((i + 1) / N * 100) + "%";
     passo = setTimeout(avanti, ATTESA);
   }
@@ -333,15 +362,17 @@
     $("#stKo").textContent = N - giuste;
     $("#stTime").textContent = mmss(usato);
     if (G) {
-      var mult = usato < (G.bonus1 || 900) ? 1.5 : usato < (G.bonus2 || 1800) ? 1.2 : 1;
-      var punti = Math.round(giuste * 10 * mult);
+      var mult = TRIVIA ? 1 : usato < (G.bonus1 || 900) ? 1.5 : usato < (G.bonus2 || 1800) ? 1.2 : 1;
+      var punti = TRIVIA ? puntiTot : Math.round(giuste * 10 * mult);
       var id = Date.now() + "-" + Math.random().toString(36).slice(2, 7);
       var lb = leggiLB();
       lb.push({ id: id, n: $("#pName").value.trim().slice(0, 24), p: punti, c: giuste, tot: N, t: Math.round(usato), g: oggi() });
       var salvato = scriviLB(lb);
       $("#stTime").textContent = mmss(usato);
       $("#resMsg").textContent += " Punteggio: " + punti + " punti" + (mult > 1 ? " (bonus velocità ×" + mult + ")." : ".");
-      $("#lbNote").textContent = salvato ? "Classifica salvata su questo dispositivo." : "Non è stato possibile salvare il risultato in questo browser.";
+      $("#lbNote").textContent = TRIVIA
+        ? "Le partite giocate su questo telefono. Niente viene inviato: la classifica si cancella da sola dopo 1 ora, o subito quando chiudi la pagina."
+        : (salvato ? "Classifica salvata su questo dispositivo." : "Non è stato possibile salvare il risultato in questo browser.");
       disegnaLB($("#lb"), id);
     }
     if (LIV) {

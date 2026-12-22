@@ -15,10 +15,11 @@
   C.numeroDomande = 15;
   C.minuti = 20;
   C.soglia = 70;
-  C.titolo = "Capitolo " + u + " · " + U[u - 1];
-  C.sottotitolo = "Mettiti alla prova: 15 domande a caso su questo capitolo";
-  C.nota = "Test di autovalutazione del capitolo " + u + " di " + U.length + ": 15 domande estratte a caso tra quelle del capitolo, " +
+  C.titolo = "Trivia · Capitolo " + u + " · " + U[u - 1];
+  C.sottotitolo = "15 domande a caso: più rispondi giusto e in fretta, più punti fai";
+  C.gara = { chiave: "trivia-cap-" + u, trivia: true };
+  C.nota = "Trivia di autovalutazione del capitolo " + u + " di " + U.length + ": 15 domande estratte a caso tra quelle del capitolo, " +
     "4 risposte ciascuna e una sola corretta. Obiettivo: almeno 11 risposte corrette (70%). " +
-    "Puoi ripeterlo quando vuoi: le domande e l'ordine delle risposte cambiano a ogni prova.";
+    "Puoi rigiocare quando vuoi: domande e ordine delle risposte cambiano a ogni partita.";
   C.teoria = "index.html#cap" + u;
 })();

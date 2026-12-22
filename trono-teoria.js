@@ -19,8 +19,9 @@
 
   var CHIAVE = "teoria-studiati:" + location.pathname;
   var studiati = {};
-  try { studiati = JSON.parse(localStorage.getItem(CHIAVE)) || {}; } catch (e) { studiati = {}; }
-  function salva() { try { localStorage.setItem(CHIAVE, JSON.stringify(studiati)); } catch (e) {} }
+  var MEM = window.TronoMemoria || null; /* memoria a scadenza: 1 ora, solo nella scheda aperta */
+  if (MEM) studiati = MEM.get(CHIAVE) || {};
+  function salva() { if (MEM) MEM.set(CHIAVE, studiati); }
 
   var totale = 0;
   aree.forEach(function (a) { totale += a.schede.length; });
