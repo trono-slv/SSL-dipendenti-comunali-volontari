@@ -358,3 +358,12 @@ a.tq-btn { text-decoration: none; }
 .tq-arg-b { text-align: left; min-height: 48px; padding: 10px 14px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 15px; cursor: pointer; }
 .tq-arg-b.on { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
 .tq-arg-b.on::before { content: "✓ "; color: var(--accent); }
+
+/* tabelle della teoria: stanno tutte nello schermo anche sui telefoni piccoli */
+.tt-wrap { max-width: 100%; overflow-x: auto; margin: 10px 0; -webkit-overflow-scrolling: touch; }
+.tt-wrap table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+.tt-wrap th, .tt-wrap td { overflow-wrap: anywhere; word-break: normal; min-width: 72px; }
+.tt-wrap th { background: var(--accent-soft); color: var(--ink); text-align: left; padding: 8px; }
+.tt-wrap td { border-top: 1px solid var(--line); padding: 8px; vertical-align: top; }
+.tt-wrap td:first-child { font-weight: 600; }
+@media (max-width: 520px) { .tt-wrap table { font-size: 13.5px; } .tt-wrap th, .tt-wrap td { padding: 7px 6px; } }
