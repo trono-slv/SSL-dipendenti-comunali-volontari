@@ -4,7 +4,7 @@ Teoria a schede e test del corso di 12 ore (4 ore di formazione generale e 8 di 
 Aggiornato al D.Lgs. 81/2008, all'Accordo Stato-Regioni del 17 aprile 2025 e alle regole del Servizio Civile Universale.
 
 - **Teoria** (`index.html`): 135 schede in 14 capitoli, uno per unità del corso, con il riassunto delle slide e delle spiegazioni del docente. In fondo a ogni capitolo c'è il tasto per il test del capitolo.
-- **Test per capitolo** (`test.html?u=1` … `test.html?u=14`): 15 domande estratte a caso tra quelle del capitolo, 20 minuti, obiettivo 70%. Sono gli indirizzi dei QR code inseriti nelle slide alla fine di ogni modulo.
+- **Test per capitolo** (`test.html?u=1` … `test.html?u=14`): 15 domande estratte a caso tra quelle del capitolo, 20 minuti, obiettivo 70%. I QR code nelle slide non puntano qui ma all'indirizzo fisso `trono-slv.github.io/qr/sicurezza12.html?u=N`, che rimanda a questa pagina: se la repository cambia nome, si corregge solo la riga `DEST` di quel file e i QR restano validi.
 - **Verifica finale** (`test.html`): 30 domande estratte a caso da un paniere di 252, 4 risposte ciascuna, 45 minuti, soglia 70% (21 su 30), con riepilogo, spiegazioni e riferimenti normativi.
 - **Cookie e dati**: le pagine non usano cookie e non inviano dati. Nel browser restano solo le schede segnate come studiate e la chiusura dell'avviso iniziale.
 
