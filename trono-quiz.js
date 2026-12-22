@@ -25,9 +25,6 @@
   var LB_MEM = []; /* senza memoria a scadenza la classifica vive solo finché la pagina è aperta */
   function leggiLB() { return MEM ? (MEM.get(LB_KEY) || []) : LB_MEM; }
   function scriviLB(a) { if (MEM) return MEM.set(LB_KEY, a.slice(-200)); LB_MEM = a.slice(-200); return true; }
-  var ANIM = ["Falco", "Lupo", "Delfino", "Gufo", "Riccio", "Koala", "Panda", "Gatto", "Leone", "Ghepardo", "Pinguino", "Castoro", "Fenicottero", "Camaleonte", "Scoiattolo", "Tasso", "Cervo", "Orso"];
-  var AGG = ["Rapido", "Saggio", "Prudente", "Attento", "Coraggioso", "Curioso", "Sveglio", "Tranquillo", "Brillante", "Vigile", "Accorto", "Previdente"];
-  function nomeCasuale() { return ANIM[Math.floor(Math.random() * ANIM.length)] + " " + AGG[Math.floor(Math.random() * AGG.length)] + " " + (10 + Math.floor(Math.random() * 90)); }
   var puntiTot = 0, tDom = 0;
   function classificaOggi() { return leggiLB().filter(function (e) { return e.g === oggi(); }).sort(function (a, b) { return b.p - a.p || a.t - b.t; }).slice(0, 10); }
   function disegnaLB(box, mio) {
@@ -103,8 +100,8 @@
           (TRIVIA
             ? '<li>Le domande sono estratte a caso: ogni partita è diversa.</li>' +
               '<li>Ogni risposta giusta vale da 50 a 100 punti: più rispondi in fretta, più punti prendi. Le sbagliate valgono 0.</li>' +
-              '<li>Alla fine trovi i punti, la classifica e le spiegazioni degli errori.</li>' +
-              '<li>🔒 Nessun dato viene registrato né inviato: soprannome e punteggi restano solo su questo telefono e si cancellano da soli alle 00:00, o prima se chiudi la pagina.</li>'
+              '<li>Alla fine trovi i tuoi punti e le spiegazioni degli errori.</li>' +
+              '<li>🔒 Nessun dato viene chiesto, registrato o inviato: i punti li vedi solo tu, su questo telefono, e spariscono quando chiudi la pagina.</li>'
             : '<li>Le domande sono estratte a caso: ogni prova è diversa.</li>' +
               '<li>Tocca la risposta: vedi subito se è giusta e dopo un secondo passi alla domanda successiva.</li>' +
               '<li>Alla fine trovi il punteggio e il riepilogo degli errori con le spiegazioni.</li>') +
@@ -113,9 +110,7 @@
         '<div class="tq-links" id="links"></div>' +
         '<div class="tq-legal" role="note"><strong>⚖️ Avviso legale — Riproduzione vietata</strong><p id="legal"></p></div>' +
         '<div class="tq-note" id="note"></div>' +
-        (G ? (TRIVIA
-          ? '<label class="tq-name"><span>👤 Il tuo soprannome in classifica: tieni quello casuale o scrivine uno tuo (niente nome e cognome)</span><span style="display:flex;gap:8px"><input type="text" id="pName" maxlength="24" autocomplete="off" style="flex:1;min-width:0;width:100%"><button type="button" class="tq-btn ghost" id="bDado" style="width:auto;min-width:64px;margin:0" aria-label="Un altro soprannome casuale">🎲</button></span></label>'
-          : '<label class="tq-name"><span>👤 Il tuo nome (comparirà in classifica)</span><input type="text" id="pName" maxlength="24" autocomplete="off" placeholder="Nome e cognome"></label>') : '') +
+        (G && !TRIVIA ? ('<label class="tq-name"><span>👤 Il tuo nome (comparirà in classifica)</span><input type="text" id="pName" maxlength="24" autocomplete="off" placeholder="Nome e cognome"></label>') : '') +
         '<label class="tq-accept"><input type="checkbox" id="accept"> <span>Ho letto l\'avviso legale e mi impegno a usare il test solo per la mia formazione personale.</span></label>' +
         '<button class="tq-btn" id="bStart" disabled>' + (TRIVIA ? 'Inizia la trivia' : 'Inizia il test') + '</button>' +
         '<a class="tq-btn ghost tq-mt hidden" id="bTeoria">📖 Studia la teoria</a>' +
@@ -144,7 +139,7 @@
           (LIV ? '<div class="tq-lvstats" id="lvStats"></div>' : '') +
           '<div class="tq-btns"><button class="tq-btn" id="bAgain">Nuovo test</button><button class="tq-btn ghost" id="bHome">Torna all\'inizio</button></div>' +
         '</div>' +
-        (G ? '<div class="tq-card"><h2>🏆 ' + (TRIVIA ? 'Classifica' : 'Classifica di oggi') + '</h2><p class="tq-sub" id="lbNote"></p><div id="lb"></div></div>' : '') +
+        (G && !TRIVIA ? '<div class="tq-card"><h2>🏆 Classifica di oggi</h2><p class="tq-sub" id="lbNote"></p><div id="lb"></div></div>' : '') +
         '<div class="tq-card"><h2>Riepilogo delle risposte</h2>' +
           '<div class="tq-filter"><button id="fKo" class="on">Solo errori</button><button id="fAll">Tutte</button></div>' +
           '<ul class="tq-review" id="review"></ul></div>' +
@@ -205,16 +200,11 @@
   var domande = [], i = 0, risposte = [], fine = 0, tick = null, attivo = false, inizio = 0, scaduto = false;
 
   function abilita() {
-    var okNome = !G || $("#pName").value.trim().length >= 2;
+    var okNome = !G || TRIVIA || $("#pName").value.trim().length >= 2;
     $("#bStart").disabled = !($("#accept").checked && okNome);
   }
-  if (TRIVIA) {
-    var nIn = $("#pName");
-    nIn.value = (MEM && MEM.get("soprannome")) || nomeCasuale();
-    $("#bDado").addEventListener("click", function () { nIn.value = nomeCasuale(); abilita(); });
-  }
   $("#accept").addEventListener("change", abilita);
-  if (G) $("#pName").addEventListener("input", abilita);
+  if (G && !TRIVIA) $("#pName").addEventListener("input", abilita);
   $("#bStart").addEventListener("click", avvia);
   $("#bTopHome").addEventListener("click", function () {
     if (attivo) $("#modal").classList.remove("hidden"); else vaiHome();
@@ -267,8 +257,7 @@
       else opz = mescola([giusta].concat(errate));
       return { d: q.d, s: q.s, rif: q.rif, l: q.l, opz: opz };
     });
-    if (G && $("#pName").value.trim().length < 2) { mostra("sStart"); $("#pName").focus(); return; }
-    if (TRIVIA && MEM) MEM.set("soprannome", $("#pName").value.trim().slice(0, 24));
+    if (G && !TRIVIA && $("#pName").value.trim().length < 2) { mostra("sStart"); $("#pName").focus(); return; }
     i = 0; risposte = []; scaduto = false; attivo = true; puntiTot = 0;
     inizio = Date.now(); fine = inizio + MINUTI * 60000;
     clearInterval(tick); clearTimeout(passo); tick = setInterval(aggiornaTimer, 500); aggiornaTimer();
@@ -361,18 +350,18 @@
     $("#stOk").textContent = giuste;
     $("#stKo").textContent = N - giuste;
     $("#stTime").textContent = mmss(usato);
-    if (G) {
-      var mult = TRIVIA ? 1 : usato < (G.bonus1 || 900) ? 1.5 : usato < (G.bonus2 || 1800) ? 1.2 : 1;
-      var punti = TRIVIA ? puntiTot : Math.round(giuste * 10 * mult);
+    if (TRIVIA) {
+      $("#resTitle").textContent = (scaduto ? "Tempo scaduto · " : "") + puntiTot + " punti";
+    } else if (G) {
+      var mult = usato < (G.bonus1 || 900) ? 1.5 : usato < (G.bonus2 || 1800) ? 1.2 : 1;
+      var punti = Math.round(giuste * 10 * mult);
       var id = Date.now() + "-" + Math.random().toString(36).slice(2, 7);
       var lb = leggiLB();
       lb.push({ id: id, n: $("#pName").value.trim().slice(0, 24), p: punti, c: giuste, tot: N, t: Math.round(usato), g: oggi() });
       var salvato = scriviLB(lb);
       $("#stTime").textContent = mmss(usato);
       $("#resMsg").textContent += " Punteggio: " + punti + " punti" + (mult > 1 ? " (bonus velocità ×" + mult + ")." : ".");
-      $("#lbNote").textContent = TRIVIA
-        ? "Le partite giocate su questo telefono. Niente viene inviato: la classifica si cancella da sola alle 00:00, o prima se chiudi la pagina."
-        : (salvato ? "Classifica salvata su questo dispositivo." : "Non è stato possibile salvare il risultato in questo browser.");
+      $("#lbNote").textContent = (salvato ? "Classifica salvata su questo dispositivo." : "Non è stato possibile salvare il risultato in questo browser.");
       disegnaLB($("#lb"), id);
     }
     if (LIV) {
