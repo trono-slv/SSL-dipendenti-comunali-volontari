@@ -20,7 +20,7 @@
   var G = C.gara || null; /* modalità gara: nome, punti, classifica del giorno */
   var LB_KEY = G ? (G.chiave || "trono-classifica:" + location.pathname) : null;
   function oggi() { var d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
-  var MEM = window.TronoMemoria || null; /* memoria a scadenza (1 ora, solo nella scheda aperta) */
+  var MEM = window.TronoMemoria || null; /* memoria a scadenza (fino alle 00:00, solo nella scheda aperta) */
   var TRIVIA = !!(G && G.trivia);
   var LB_MEM = []; /* senza memoria a scadenza la classifica vive solo finché la pagina è aperta */
   function leggiLB() { return MEM ? (MEM.get(LB_KEY) || []) : LB_MEM; }
@@ -104,7 +104,7 @@
             ? '<li>Le domande sono estratte a caso: ogni partita è diversa.</li>' +
               '<li>Ogni risposta giusta vale da 50 a 100 punti: più rispondi in fretta, più punti prendi. Le sbagliate valgono 0.</li>' +
               '<li>Alla fine trovi i punti, la classifica e le spiegazioni degli errori.</li>' +
-              '<li>🔒 Nessun dato viene registrato né inviato: soprannome e punteggi restano solo su questo telefono e si cancellano da soli dopo 1 ora, o subito quando chiudi la pagina.</li>'
+              '<li>🔒 Nessun dato viene registrato né inviato: soprannome e punteggi restano solo su questo telefono e si cancellano da soli alle 00:00, o prima se chiudi la pagina.</li>'
             : '<li>Le domande sono estratte a caso: ogni prova è diversa.</li>' +
               '<li>Tocca la risposta: vedi subito se è giusta e dopo un secondo passi alla domanda successiva.</li>' +
               '<li>Alla fine trovi il punteggio e il riepilogo degli errori con le spiegazioni.</li>') +
@@ -371,7 +371,7 @@
       $("#stTime").textContent = mmss(usato);
       $("#resMsg").textContent += " Punteggio: " + punti + " punti" + (mult > 1 ? " (bonus velocità ×" + mult + ")." : ".");
       $("#lbNote").textContent = TRIVIA
-        ? "Le partite giocate su questo telefono. Niente viene inviato: la classifica si cancella da sola dopo 1 ora, o subito quando chiudi la pagina."
+        ? "Le partite giocate su questo telefono. Niente viene inviato: la classifica si cancella da sola alle 00:00, o prima se chiudi la pagina."
         : (salvato ? "Classifica salvata su questo dispositivo." : "Non è stato possibile salvare il risultato in questo browser.");
       disegnaLB($("#lb"), id);
     }

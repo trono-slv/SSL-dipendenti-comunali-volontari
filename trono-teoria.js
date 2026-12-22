@@ -19,7 +19,7 @@
 
   var CHIAVE = "teoria-studiati:" + location.pathname;
   var studiati = {};
-  var MEM = window.TronoMemoria || null; /* memoria a scadenza: 1 ora, solo nella scheda aperta */
+  var MEM = window.TronoMemoria || null; /* memoria a scadenza: fino alle 00:00, solo nella scheda aperta */
   if (MEM) studiati = MEM.get(CHIAVE) || {};
   function salva() { if (MEM) MEM.set(CHIAVE, studiati); }
 
