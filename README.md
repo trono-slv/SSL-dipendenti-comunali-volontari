@@ -1,7 +1,7 @@
 # Salute e sicurezza · dipendenti comunali e volontari
 
-Teoria a schede e test del corso di 12 ore (4 ore di formazione generale e 8 di formazione specifica, rischio medio), valido anche come Modulo ZERO per gli operatori volontari. A cura del **Dott. Salvatore Trono**.
-Aggiornato al D.Lgs. 81/2008, all'Accordo Stato-Regioni del 17 aprile 2025 e alle regole del Servizio Civile Universale.
+Teoria a schede e test del corso di 12 ore (4 ore di formazione generale e 8 di formazione specifica, rischio medio), valido anche come formazione sui rischi per gli operatori volontari. A cura del **Dott. Salvatore Trono**.
+Aggiornato al D.Lgs. 81/2008, all'Accordo Stato-Regioni del 17 aprile 2025 e alle regole per gli operatori volontari.
 
 - **Teoria** (`index.html`): 144 schede in 14 capitoli, uno per unità del corso, con il riassunto delle slide e delle spiegazioni del docente. In fondo a ogni capitolo c'è il tasto per il test del capitolo.
 - **Trivia per capitolo** (`test.html?u=1` … `test.html?u=14`): 15 domande estratte a caso tra quelle del capitolo, da 50 a 100 punti per risposta giusta secondo la velocità, nessun nome né soprannome, nessuna classifica: alla fine solo i punti, visibili al corsista; 20 minuti, obiettivo 70%. La risposta giusta cade in A, B, C e D in parti uguali. I QR code nelle slide non puntano qui ma all'indirizzo fisso `trono-slv.github.io/qr/sicurezza12.html?u=N`, che rimanda a questa pagina: se la repository cambia nome, si corregge solo la riga `DEST` di quel file e i QR restano validi.
