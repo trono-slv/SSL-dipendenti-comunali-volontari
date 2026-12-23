@@ -96,7 +96,7 @@
           '<div class="tq-chip"><b id="cT"></b><span>minuti</span></div>' +
           '<div class="tq-chip"><b id="cS"></b><span>soglia</span></div>' +
         '</div>' +
-        '<ul class="tq-how">' +
+        '<details class="tq-det"' + (window.innerWidth >= 720 && window.innerHeight > 520 ? " open" : "") + '><summary>ℹ️ Come funziona</summary><ul class="tq-how">' +
           (TRIVIA
             ? '<li>Le domande sono estratte a caso: ogni partita è diversa.</li>' +
               '<li>Ogni risposta giusta vale da 50 a 100 punti: più rispondi in fretta, più punti prendi. Le sbagliate valgono 0.</li>' +
@@ -105,14 +105,13 @@
             : '<li>Le domande sono estratte a caso: ogni prova è diversa.</li>' +
               '<li>Tocca la risposta: vedi subito se è giusta e dopo un secondo passi alla domanda successiva.</li>' +
               '<li>Alla fine trovi il punteggio e il riepilogo degli errori con le spiegazioni.</li>') +
-        '</ul>' +
+        '</ul><div class="tq-note" id="note"></div></details>' +
         (C.argomenti ? '<div class="tq-arg"><p class="tq-links-tit">🎯 Su cosa vuoi esercitarti?</p><div class="tq-arg-list" id="argList"></div></div>' : '') +
         '<div class="tq-links" id="links"></div>' +
         '<div class="tq-legal" role="note"><strong>⚖️ Avviso legale — Riproduzione vietata</strong><p id="legal"></p></div>' +
-        '<div class="tq-note" id="note"></div>' +
         (G && !TRIVIA ? ('<label class="tq-name"><span>👤 Il tuo nome (comparirà in classifica)</span><input type="text" id="pName" maxlength="24" autocomplete="off" placeholder="Nome e cognome"></label>') : '') +
-        '<label class="tq-accept"><input type="checkbox" id="accept"> <span>Ho letto l\'avviso legale e mi impegno a usare il test solo per la mia formazione personale.</span></label>' +
-        '<button class="tq-btn" id="bStart" disabled>' + (TRIVIA ? 'Inizia la trivia' : 'Inizia il test') + '</button>' +
+        '<div class="tq-avvio"><label class="tq-accept"><input type="checkbox" id="accept"> <span>Ho letto l\'avviso legale e mi impegno a usare il test solo per la mia formazione personale.</span></label>' +
+        '<button class="tq-btn" id="bStart" disabled>' + (TRIVIA ? 'Inizia la trivia' : 'Inizia il test') + '</button></div>' +
         '<a class="tq-btn ghost tq-mt hidden" id="bTeoria">📖 Studia la teoria</a>' +
       '</div></section>' +
 
@@ -235,8 +234,27 @@
   function mostra(id) {
     ["sStart", "sQuiz", "sRes"].forEach(function (s) { $("#" + s).classList.toggle("hidden", s !== id); });
     $("#bTopHome").classList.toggle("hidden", id === "sStart");
+    document.body.classList.toggle("tq-play", id === "sQuiz");
     window.scrollTo(0, 0);
   }
+
+  /* Sul telefono domanda e risposte devono stare tutte nello schermo, qualunque sia la misura:
+     si parte dal carattere pieno e si stringe un passo alla volta, mai sotto i 14 px (13,5 solo sugli schermi piccolissimi). */
+  var PASSI = [1.12, 1.06, 1, .96, .92, .88, .84, .8, .76];
+  function adatta() {
+    if (!document.body.classList.contains("tq-play")) return;
+    var sez = $("#sQuiz"), box = $("#opts"), vv = window.visualViewport;
+    var alto = Math.min(window.innerHeight, vv && vv.scale === 1 ? vv.height : window.innerHeight);
+    function entra() { return box.getBoundingClientRect().bottom + window.pageYOffset + 6 <= alto; }
+    document.body.classList.remove("tq-mini");
+    for (var n = 0; n < PASSI.length; n++) {
+      sez.style.setProperty("--s", PASSI[n]);
+      if (entra()) return;
+    }
+    document.body.classList.add("tq-mini"); /* solo schermi piccolissimi: si stringono anche testata e margini */
+  }
+  window.addEventListener("resize", adatta);
+  window.addEventListener("orientationchange", function () { setTimeout(adatta, 250); });
 
   function avvia() {
     var scelte, pool = C.domande;
@@ -288,6 +306,7 @@
       box.appendChild(b);
     });
     $("#fb").className = "tq-fb tq-fb-mini hidden";
+    adatta();
     tDom = Date.now();
   }
 
