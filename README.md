@@ -5,7 +5,8 @@ Aggiornato al D.Lgs. 81/2008, all'Accordo Stato-Regioni del 17 aprile 2025 e all
 
 - **Teoria** (`index.html`): 144 schede in 14 capitoli, uno per unità del corso, con il riassunto delle slide e delle spiegazioni del docente. In fondo a ogni capitolo c'è il tasto per il test del capitolo.
 - **Trivia per capitolo** (`test.html?u=1` … `test.html?u=14`): 15 domande estratte a caso tra quelle del capitolo, da 50 a 100 punti per risposta giusta secondo la velocità, nessun nome né soprannome, nessuna classifica: alla fine solo i punti, visibili al corsista; 20 minuti, obiettivo 70%. La risposta giusta cade in A, B, C e D in parti uguali. I QR code nelle slide non puntano qui ma all'indirizzo fisso `trono-slv.github.io/qr/sicurezza12.html?u=N`, che rimanda a questa pagina: se la repository cambia nome, si corregge solo la riga `DEST` di quel file e i QR restano validi.
-- **Verifica finale** (`test.html`): 30 domande estratte a caso da un paniere di 261, 4 risposte ciascuna, 45 minuti, soglia 70% (21 su 30), con riepilogo, spiegazioni e riferimenti normativi.
+- **Verifica finale** (`test.html`): 30 domande estratte a caso da un paniere di 261, 4 risposte ciascuna, 45 minuti, soglia 70% (21 su 30), con riepilogo e spiegazioni.
+- **Regola delle domande**: nessun riferimento a sentenze; se si cita un articolo, si dice sempre di che cosa tratta (per esempio: «Che cosa dice l'articolo 37 in merito alla formazione dei lavoratori?»).
 - **Cookie e dati**: nessun cookie e nessun dato registrato o inviato. I punti della trivia non vengono salvati; le schede studiate stanno solo nella scheda aperta del browser (`sessionStorage`, file `memoria.js`): si cancellano da soli alle 00:00, o prima se si chiude la pagina.
 
 Le parti su primo soccorso, incendio e attrezzature sono informazione: non sostituiscono i corsi abilitanti o specifici (D.M. 388/2003, D.M. 2 settembre 2021, art. 73 D.Lgs. 81/2008).
