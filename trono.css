@@ -125,6 +125,7 @@ h2 { font-size: 1.2rem; margin: 0 0 10px; }
 .tq-btn:disabled { background: var(--line); color: var(--ink-3); cursor: not-allowed; filter: none; }
 .tq-btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--line); }
 .tq-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.tq-finali { grid-template-columns: repeat(3, 1fr); }
 
 /* ---------- Quiz ---------- */
 .tq-bar-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
@@ -335,7 +336,7 @@ a.tq-btn { text-decoration: none; }
   .tq-card { padding: 16px; }
   .tq-chip b { font-size: 1.2rem; }
   .tq-author span { display: none; }
-  .tq-btns { grid-template-columns: 1fr; }
+  .tq-btns, .tq-finali { grid-template-columns: 1fr; }
 }
 
 @media print {

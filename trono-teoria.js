@@ -108,7 +108,7 @@
       sez.appendChild(d);
     });
     if (a.test) {
-      var at = el("a", "tq-btn tt-cap-test", "✍️ Mettiti alla prova: 15 domande su questo capitolo");
+      var at = el("a", "tq-btn tt-cap-test", "✍️ Fai il test: 30 domande su questo capitolo");
       at.href = a.test; at.style.marginTop = "14px";
       sez.appendChild(at);
     }

@@ -21,7 +21,7 @@
   var LB_KEY = G ? (G.chiave || "trono-classifica:" + location.pathname) : null;
   function oggi() { var d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
   var MEM = window.TronoMemoria || null; /* memoria a scadenza (fino alle 00:00, solo nella scheda aperta) */
-  var TRIVIA = !!(G && G.trivia);
+  var PUNTI = !!(G && G.soloPunti); /* solo punteggio: niente nome, niente classifica */
   var LB_MEM = []; /* senza memoria a scadenza la classifica vive solo finché la pagina è aperta */
   function leggiLB() { return MEM ? (MEM.get(LB_KEY) || []) : LB_MEM; }
   function scriviLB(a) { if (MEM) return MEM.set(LB_KEY, a.slice(-200)); LB_MEM = a.slice(-200); return true; }
@@ -79,6 +79,11 @@
   document.title = C.titolo + " | " + AUTORE;
   var anno = new Date().getFullYear();
 
+  /* i tre tasti finali compaiono due volte: sotto il risultato e in fondo al riepilogo */
+  var FINALI = '<div class="tq-btns tq-finali"><button class="tq-btn" type="button" data-fa="riprova">🔁 Riprova questo test</button>' +
+    '<button class="tq-btn" type="button" data-fa="nuovo">🎲 Nuovo test</button>' +
+    '<button class="tq-btn ghost" type="button" data-fa="home">🏠 Torna alla Home</button></div>';
+
   document.body.innerHTML =
     '<header class="tq-top"><div class="tq-top-in">' +
       '<div class="tq-logo" aria-hidden="true">ST</div>' +
@@ -97,10 +102,10 @@
           '<div class="tq-chip"><b id="cS"></b><span>soglia</span></div>' +
         '</div>' +
         '<details class="tq-det"' + (window.innerWidth >= 720 && window.innerHeight > 520 ? " open" : "") + '><summary>ℹ️ Come funziona</summary><ul class="tq-how">' +
-          (TRIVIA
-            ? '<li>Le domande sono estratte a caso: ogni partita è diversa.</li>' +
+          (PUNTI
+            ? '<li>Le domande sono estratte a caso: ogni nuovo test è diverso.</li>' +
               '<li>Ogni risposta giusta vale da 50 a 100 punti: più rispondi in fretta, più punti prendi. Le sbagliate valgono 0.</li>' +
-              '<li>Alla fine trovi i tuoi punti e le spiegazioni degli errori.</li>' +
+              '<li>Alla fine trovi il risultato, tutte le tue risposte e la spiegazione di quelle sbagliate.</li>' +
               '<li>🔒 Nessun dato viene chiesto, registrato o inviato: i punti li vedi solo tu, su questo telefono, e spariscono quando chiudi la pagina.</li>'
             : '<li>Le domande sono estratte a caso: ogni prova è diversa.</li>' +
               '<li>Tocca la risposta: vedi subito se è giusta e dopo un secondo passi alla domanda successiva.</li>' +
@@ -109,9 +114,9 @@
         (C.argomenti ? '<div class="tq-arg"><p class="tq-links-tit">🎯 Su cosa vuoi esercitarti?</p><div class="tq-arg-list" id="argList"></div></div>' : '') +
         '<div class="tq-links" id="links"></div>' +
         '<div class="tq-legal" role="note"><strong>⚖️ Avviso legale — Riproduzione vietata</strong><p id="legal"></p></div>' +
-        (G && !TRIVIA ? ('<label class="tq-name"><span>👤 Il tuo nome (comparirà in classifica)</span><input type="text" id="pName" maxlength="24" autocomplete="off" placeholder="Nome e cognome"></label>') : '') +
+        (G && !PUNTI ? ('<label class="tq-name"><span>👤 Il tuo nome (comparirà in classifica)</span><input type="text" id="pName" maxlength="24" autocomplete="off" placeholder="Nome e cognome"></label>') : '') +
         '<div class="tq-avvio"><label class="tq-accept"><input type="checkbox" id="accept"> <span>Ho letto l\'avviso legale e mi impegno a usare il test solo per la mia formazione personale.</span></label>' +
-        '<button class="tq-btn" id="bStart" disabled>' + (TRIVIA ? 'Inizia la trivia' : 'Inizia il test') + '</button></div>' +
+        '<button class="tq-btn" id="bStart" disabled>' + 'Inizia il test' + '</button></div>' +
         '<a class="tq-btn ghost tq-mt hidden" id="bTeoria">📖 Studia la teoria</a>' +
       '</div></section>' +
 
@@ -136,12 +141,12 @@
             '<div class="tq-stat"><b id="stTime"></b><span>tempo usato</span></div>' +
           '</div>' +
           (LIV ? '<div class="tq-lvstats" id="lvStats"></div>' : '') +
-          '<div class="tq-btns"><button class="tq-btn" id="bAgain">Nuovo test</button><button class="tq-btn ghost" id="bHome">Torna all\'inizio</button></div>' +
+          FINALI +
         '</div>' +
-        (G && !TRIVIA ? '<div class="tq-card"><h2>🏆 Classifica di oggi</h2><p class="tq-sub" id="lbNote"></p><div id="lb"></div></div>' : '') +
+        (G && !PUNTI ? '<div class="tq-card"><h2>🏆 Classifica di oggi</h2><p class="tq-sub" id="lbNote"></p><div id="lb"></div></div>' : '') +
         '<div class="tq-card"><h2>Riepilogo delle risposte</h2>' +
-          '<div class="tq-filter"><button id="fKo" class="on">Solo errori</button><button id="fAll">Tutte</button></div>' +
-          '<ul class="tq-review" id="review"></ul></div>' +
+          '<div class="tq-filter"><button id="fAll" class="on">Tutte</button><button id="fKo">Solo errori</button></div>' +
+          '<ul class="tq-review" id="review"></ul>' + FINALI.replace(/<div/, '<div style="margin-top:18px"') + '</div>' +
       '</section>' +
     '</main>' +
     '<footer class="tq-foot">© ' + anno + ' <b>' + AUTORE + '</b> — Tutti i diritti riservati.<br>' +
@@ -199,22 +204,27 @@
   var domande = [], i = 0, risposte = [], fine = 0, tick = null, attivo = false, inizio = 0, scaduto = false;
 
   function abilita() {
-    var okNome = !G || TRIVIA || $("#pName").value.trim().length >= 2;
+    var okNome = !G || PUNTI || $("#pName").value.trim().length >= 2;
     $("#bStart").disabled = !($("#accept").checked && okNome);
   }
   $("#accept").addEventListener("change", abilita);
-  if (G && !TRIVIA) $("#pName").addEventListener("input", abilita);
-  $("#bStart").addEventListener("click", avvia);
+  if (G && !PUNTI) $("#pName").addEventListener("input", abilita);
+  $("#bStart").addEventListener("click", function () { avvia(false); });
   $("#bTopHome").addEventListener("click", function () {
     if (attivo) $("#modal").classList.remove("hidden"); else vaiHome();
   });
   $("#mNo").addEventListener("click", function () { $("#modal").classList.add("hidden"); });
   $("#mYes").addEventListener("click", function () { $("#modal").classList.add("hidden"); vaiHome(); });
   function vaiHome() {
-    attivo = false; clearInterval(tick); clearTimeout(passo); mostra("sStart");
+    attivo = false; clearInterval(tick); clearTimeout(passo);
+    if (C.home) location.href = C.home; else mostra("sStart");
   }
-  $("#bAgain").addEventListener("click", avvia);
-  $("#bHome").addEventListener("click", vaiHome);
+  document.querySelectorAll("[data-fa]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var f = b.getAttribute("data-fa");
+      if (f === "home") vaiHome(); else avvia(f === "riprova");
+    });
+  });
   $("#fKo").addEventListener("click", function () { filtro(true); });
   $("#fAll").addEventListener("click", function () { filtro(false); });
 
@@ -256,15 +266,27 @@
   window.addEventListener("resize", adatta);
   window.addEventListener("orientationchange", function () { setTimeout(adatta, 250); });
 
-  function avvia() {
+  var ultime = [], viste = [];
+  /* per un nuovo test si prendono prima le domande non ancora uscite */
+  function estrai(pool, n) {
+    var nuove = mescola(pool.filter(function (q) { return viste.indexOf(q) < 0; }));
+    var gia = mescola(pool.filter(function (q) { return viste.indexOf(q) >= 0; }));
+    return mescola(nuove.concat(gia).slice(0, n));
+  }
+
+  function avvia(stesse) {
     var scelte, pool = C.domande;
     if (C.argomenti && ARG) pool = C.domande.filter(function (q) { return q.a === ARG; });
     if (LIV) {
       scelte = [];
       Object.keys(LIV).forEach(function (k) {
-        scelte = scelte.concat(mescola(pool.filter(function (q) { return q.l === k; })).slice(0, LIV[k].n));
+        scelte = scelte.concat(estrai(pool.filter(function (q) { return q.l === k; }), LIV[k].n));
       });
-    } else scelte = mescola(pool).slice(0, N);
+    } else scelte = estrai(pool, N);
+    if (stesse && ultime.length) scelte = mescola(ultime); /* stesse domande, ordine e risposte rimescolati */
+    ultime = scelte;
+    if (viste.length + N > pool.length) viste = [];
+    viste = viste.concat(scelte.filter(function (q) { return viste.indexOf(q) < 0; }));
     /* posizione della risposta giusta distribuita in modo uniforme: A, B, C e D circa il 25% ciascuna */
     var posti = mescola(scelte.map(function (q, n) { return n % 4; }));
     domande = scelte.map(function (q, n) {
@@ -275,7 +297,7 @@
       else opz = mescola([giusta].concat(errate));
       return { d: q.d, s: q.s, rif: q.rif, l: q.l, opz: opz };
     });
-    if (G && !TRIVIA && $("#pName").value.trim().length < 2) { mostra("sStart"); $("#pName").focus(); return; }
+    if (G && !PUNTI && $("#pName").value.trim().length < 2) { mostra("sStart"); $("#pName").focus(); return; }
     i = 0; risposte = []; scaduto = false; attivo = true; puntiTot = 0;
     inizio = Date.now(); fine = inizio + MINUTI * 60000;
     clearInterval(tick); clearTimeout(passo); tick = setInterval(aggiornaTimer, 500); aggiornaTimer();
@@ -325,8 +347,8 @@
     var fb = $("#fb");
     fb.className = "tq-fb tq-fb-mini " + (ok ? "ok" : "ko");
     var guadagno = 0;
-    if (TRIVIA && ok) { guadagno = Math.round(50 + Math.max(0, 50 - (Date.now() - tDom) / 1000 * 2.5)); puntiTot += guadagno; }
-    fb.textContent = ok ? "✓ Corretta" + (TRIVIA ? " · +" + guadagno + " punti" : "") : "✗ Errata — la giusta è la " + LETTERE[giusta];
+    if (PUNTI && ok) { guadagno = Math.round(50 + Math.max(0, 50 - (Date.now() - tDom) / 1000 * 2.5)); puntiTot += guadagno; }
+    fb.textContent = ok ? "✓ Corretta" + (PUNTI ? " · +" + guadagno + " punti" : "") : "✗ Errata — la giusta è la " + LETTERE[giusta];
     $("#prog").style.width = ((i + 1) / N * 100) + "%";
     passo = setTimeout(avanti, ATTESA);
   }
@@ -349,9 +371,12 @@
       if (ok) giuste++;
       var li = el("li", ok ? "ok" : "ko");
       li.appendChild(el("div", "q", (n + 1) + ". " + (LIV && q.l ? "[" + LIV[q.l].etichetta + "] " : "") + q.d));
-      if (!ok) li.appendChild(el("div", "a ko", "La tua risposta: " + (r == null ? "nessuna (tempo scaduto)" : q.opz[r].t)));
-      li.appendChild(el("div", "a ok", (ok ? "✓ " : "Risposta giusta: ") + q.opz[g].t));
-      if (q.s) li.appendChild(el("div", "s", q.s));
+      if (ok) li.appendChild(el("div", "a ok", "✓ La tua risposta, giusta: " + q.opz[g].t));
+      else {
+        li.appendChild(el("div", "a ko", "✗ La tua risposta: " + (r == null ? "nessuna (tempo scaduto)" : q.opz[r].t)));
+        li.appendChild(el("div", "a ok", "✓ Risposta giusta: " + q.opz[g].t));
+        if (q.s) li.appendChild(el("div", "s", "Perché: " + q.s));
+      }
       lista.appendChild(li);
     });
     var pct = Math.round(giuste / N * 100);
@@ -365,12 +390,12 @@
     $("#resTitle").textContent = scaduto ? "Tempo scaduto" : "Test completato";
     $("#resMsg").textContent = promosso
       ? "Ottimo lavoro! Hai raggiunto la soglia del " + SOGLIA + "%. Ripassa comunque gli errori qui sotto."
-      : "Non hai raggiunto la soglia del " + SOGLIA + "%. Rileggi le spiegazioni degli errori e riprova.";
+      : "Non hai raggiunto la soglia del " + SOGLIA + "%. Leggi le spiegazioni degli errori qui sotto e riprova.";
     $("#stOk").textContent = giuste;
     $("#stKo").textContent = N - giuste;
     $("#stTime").textContent = mmss(usato);
-    if (TRIVIA) {
-      $("#resTitle").textContent = (scaduto ? "Tempo scaduto · " : "") + puntiTot + " punti";
+    if (PUNTI) {
+      $("#resTitle").textContent = (scaduto ? "Tempo scaduto · " : "") + giuste + " su " + N + " · " + puntiTot + " punti";
     } else if (G) {
       var mult = usato < (G.bonus1 || 900) ? 1.5 : usato < (G.bonus2 || 1800) ? 1.2 : 1;
       var punti = Math.round(giuste * 10 * mult);
@@ -392,7 +417,7 @@
         box.appendChild(c);
       });
     }
-    filtro(giuste < N);
+    filtro(false);
     mostra("sRes");
   }
 

@@ -12,7 +12,7 @@
     b.innerHTML =
       '<div class="tp-in"><p><b>🔒 Niente cookie, nessun dato registrato</b>' +
       'Questo sito non usa cookie e non registra né invia dati: niente profilazione, statistiche o pubblicità, e risposte e punteggi non arrivano a nessuno. ' +
-      'Non ti chiediamo nome né soprannome: i punti della trivia li vedi solo tu e spariscono quando chiudi la pagina; le schede segnate come studiate restano solo sul tuo telefono e si cancellano da sole alle 00:00, o prima se chiudi la pagina. ' +
+      'Non ti chiediamo nome né soprannome: i punti del test li vedi solo tu e spariscono quando chiudi la pagina; le schede segnate come studiate restano solo sul tuo telefono e si cancellano da sole alle 00:00, o prima se chiudi la pagina. ' +
       'Le pagine sono ospitate da GitHub, che come ogni hosting può registrare dati tecnici di connessione per motivi di sicurezza.</p>' +
       '<button type="button" class="tq-btn">Ho capito</button></div>';
     var st = document.createElement("style");
