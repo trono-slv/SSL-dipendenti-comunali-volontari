@@ -865,6 +865,26 @@ window.TEORIA = {
      ]
     },
     {
+     "titolo": "L’INPS: che cos’è e che cosa fa per te",
+     "sintesi": "",
+     "html": "<ul><li>Raccoglie i <b>contributi</b>: li versano datore di lavoro e lavoratore</li><li>Paga le <b>pensioni</b>, anche ai dipendenti pubblici</li><li>Paga la <b>malattia</b> a molti lavoratori privati. Ai dipendenti la paga il Comune</li><li>Manda le <b>visite fiscali</b> a chi è in malattia</li><li>Sostiene chi <b>perde il lavoro</b>, con la disoccupazione</li><li>Paga l’<b>assegno unico</b> per i figli e l’<b>invalidità civile</b></li></ul><p class=\"nota\"><b>In breve.</b> INPS vuol dire Istituto Nazionale della Previdenza Sociale. Previdenza significa mettere da parte oggi per quando servirà domani. Ogni mese una parte dello stipendio va all’INPS: sono i contributi. Li versa in parte il datore di lavoro e in parte il lavoratore.</p><p class=\"nota\"><b>Esempio.</b> Un’impiegata comunale ha l’influenza. Il medico invia il certificato all’INPS per via telematica. Lo stipendio lo paga il Comune, ma la visita di controllo può mandarla l’INPS.</p>",
+     "ricorda": [
+      "Raccoglie i contributi: li versano datore di lavoro e lavoratore",
+      "Paga le pensioni, anche ai dipendenti pubblici",
+      "Paga la malattia a molti lavoratori privati. Ai dipendenti la paga il Comune"
+     ]
+    },
+    {
+     "titolo": "INAIL e INPS: la differenza",
+     "sintesi": "",
+     "html": "<table><thead><tr><th>Domanda</th><th>INAIL</th><th>INPS</th></tr></thead><tbody><tr><td>A che cosa serve?</td><td>Assicura contro <b>infortuni sul lavoro</b> e <b>malattie professionali</b></td><td>Gestisce la <b>previdenza</b>: pensioni e sostegni</td></tr><tr><td>Chi lo paga?</td><td>Il datore di lavoro, con il premio</td><td>Datore di lavoro e lavoratore, con i contributi</td></tr><tr><td>Quando interviene?</td><td>Ti fai male o ti ammali <b>a causa del lavoro</b>, anche nel tragitto</td><td>Vai in pensione, perdi il lavoro, ti ammali per <b>altri motivi</b></td></tr><tr><td>Che cosa dà?</td><td>Indennità, cure, protesi, riabilitazione, rendita</td><td>Pensione, disoccupazione, assegno unico, invalidità civile</td></tr><tr><td>Che altro fa?</td><td>Prevenzione, ricerca, verifiche su impianti e attrezzature</td><td>Visite fiscali a chi è in malattia</td></tr><tr><td>Esempio</td><td>Cadi dalle scale dell’ufficio: è <b>infortunio</b></td><td>Cadi dalle scale di casa la domenica: è <b>malattia</b></td></tr></tbody></table><p class=\"nota\"><b>In breve.</b> INAIL e INPS si confondono spesso, ma fanno due cose diverse. Per distinguerli basta una domanda: c’entra il lavoro? Se vi siete fatti male o vi siete ammalati a causa del lavoro, interviene l’INAIL. Vale anche per il tragitto casa-lavoro. Se la causa non è il lavoro, l’INAIL non c’entra: è una malattia comune.</p><p class=\"nota\"><b>Esempio.</b> Un’impiegata cade dalle scale dell’ufficio e si rompe un polso: è un infortunio sul lavoro, se ne occupa l’INAIL. La stessa impiegata cade dalle scale di casa, la domenica: è malattia. Lo stipendio lo paga il Comune, e l’INPS può mandare la visita di controllo.</p>",
+     "ricorda": [
+      "A che cosa serve?: Assicura contro infortuni sul lavoro e malattie professionali",
+      "Chi lo paga?: Il datore di lavoro, con il premio",
+      "Quando interviene?: Ti fai male o ti ammali a causa del lavoro, anche nel tragitto"
+     ]
+    },
+    {
      "titolo": "Infortunio: la pratica passo per passo",
      "sintesi": "",
      "html": "<ul><li><b>Avvisa subito</b> il responsabile, anche se è lieve</li><li>Vai dal medico o al pronto soccorso: di’ che è successo <b>al lavoro</b></li><li>Il medico invia il <b>certificato</b> all’INAIL</li><li>Dai al Comune <b>numero, data e giorni</b> del certificato</li><li>Il Comune fa la <b>denuncia entro 2 giorni</b>, se la prognosi supera i 3</li><li>Non sei guarito? Serve un certificato di <b>continuazione</b></li><li><b>Fine della prognosi:</b> si rientra, senza altri certificati</li></ul><p class=\"nota\"><b>In breve.</b> La pratica parte da voi. Se non avvisate, il datore di lavoro non può fare la denuncia. E chi avvisa tardi perde l’indennità per i giorni precedenti. Dal medico dite subito che è successo al lavoro, o nel tragitto.</p>",
@@ -1311,10 +1331,10 @@ window.TEORIA = {
     },
     {
      "titolo": "Com’è fatto un luogo di lavoro in regola",
-     "sintesi": "Art. 63 e Allegato IV · *Negli uffici l’altezza minima è quella delle regole urbanistiche",
-     "html": "<ul><li><b>Spazio</b>: Almeno 2 metri quadrati e 10 metri cubi a testa, soffitto a 3 metri*</li><li><b>Pavimenti</b>: Stabili, antiscivolo, senza buche</li><li><b>Aria</b>: Aria pulita a sufficienza; condizionatori puliti e controllati</li><li><b>Temperatura</b>: Adatta al lavoro che si fa, con tende o schermi al sole</li><li><b>Luce</b>: Naturale quanto basta, più luce artificiale e di emergenza</li><li><b>Uscite</b>: Vie di esodo libere, segnalate, porte facili da aprire</li><li><b>Vetri e porte trasparenti</b>: Segnalati ad altezza degli occhi, per non sbatterci contro</li><li><b>Servizi</b>: Acqua da bere, bagni e lavandini puliti</li></ul><p class=\"nota\"><b>In breve.</b> Com’è fatto un luogo di lavoro in regola? La legge ha un allegato intero che lo descrive. Almeno due metri quadrati e dieci metri cubi per ogni persona, con il soffitto alto almeno tre metri. Questa regola vale nelle aziende con più di cinque lavoratori, e sempre quando ci sono le visite mediche obbligatorie.</p><p class=\"nota\"><b>Esempio.</b> Un’impiegata viene spostata per tre mesi nell’archivio seminterrato, senza finestre. Non fa polemica: chiede al responsabile e all’RLS se quel locale è stato valutato per lavorarci. È la domanda giusta.</p>",
+     "sintesi": "Art. 63 e Allegato IV",
+     "html": "<ul><li><b>Spazio</b>: Almeno 2 m² e 10 m³ a testa; soffitto a 3 metri, negli uffici quello delle regole urbanistiche</li><li><b>Pavimenti</b>: Stabili, antiscivolo, senza buche</li><li><b>Aria</b>: Aria pulita a sufficienza; condizionatori puliti e controllati</li><li><b>Temperatura</b>: Adatta al lavoro che si fa, con tende o schermi al sole</li><li><b>Luce</b>: Naturale quanto basta, più luce artificiale e di emergenza</li><li><b>Uscite</b>: Vie di esodo libere, segnalate, porte facili da aprire</li><li><b>Vetri e porte trasparenti</b>: Segnalati ad altezza degli occhi, per non sbatterci contro</li><li><b>Servizi</b>: Acqua da bere, bagni e lavandini puliti</li></ul><p class=\"nota\"><b>In breve.</b> Com’è fatto un luogo di lavoro in regola? La legge ha un allegato intero che lo descrive. Almeno due metri quadrati e dieci metri cubi per ogni persona, con il soffitto alto almeno tre metri. Questa regola vale nelle aziende con più di cinque lavoratori, e sempre quando ci sono le visite mediche obbligatorie.</p><p class=\"nota\"><b>Esempio.</b> Un’impiegata viene spostata per tre mesi nell’archivio seminterrato, senza finestre. Non fa polemica: chiede al responsabile e all’RLS se quel locale è stato valutato per lavorarci. È la domanda giusta.</p>",
      "ricorda": [
-      "Spazio: Almeno 2 metri quadrati e 10 metri cubi a testa, soffitto a 3 metri*",
+      "Spazio: Almeno 2 m² e 10 m³ a testa; soffitto a 3 metri, negli uffici quello delle regole urbanistiche",
       "Pavimenti: Stabili, antiscivolo, senza buche",
       "Aria: Aria pulita a sufficienza; condizionatori puliti e controllati"
      ]
