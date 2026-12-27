@@ -88,6 +88,14 @@
       d.appendChild(sm);
       var body = el("div", "tt-body");
       body.innerHTML = s.html; /* testo scritto dall'autore nel file teoria-dati.js */
+      /* tabelle: sul PC normali, sul telefono ogni riga diventa una scheda con il nome della colonna */
+      body.querySelectorAll("table").forEach(function (t) {
+        var tit = [].map.call(t.querySelectorAll("thead th"), function (h) { return h.textContent.trim(); });
+        t.querySelectorAll("tbody tr").forEach(function (r) {
+          [].forEach.call(r.children, function (c, k) { if (k && tit[k]) c.setAttribute("data-l", tit[k]); });
+        });
+        if (!t.closest(".tt-wrap")) { var w = document.createElement("div"); w.className = "tt-wrap"; t.parentNode.insertBefore(w, t); w.appendChild(t); }
+      });
       if (s.ricorda && s.ricorda.length) {
         var r = el("div", "tt-box");
         r.appendChild(el("b", "", "📌 Da ricordare"));
