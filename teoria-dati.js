@@ -308,8 +308,8 @@ window.TEORIA = {
     },
     {
      "titolo": "Anche il datore di lavoro deve fare il corso",
-     "sintesi": "Il rinnovo",
-     "html": "<ul><li>Vale per <b>tutti</b> i datori di lavoro, anche se hanno un RSPP</li><li>Dura almeno <b>16 ore</b></li><li>Va concluso entro <b>maggio 2027</b></li><li>Per l’impresa affidataria nei cantieri: <b>6 ore in più</b></li><li><b>Il rinnovo</b>: In aula, in videoconferenza o anche in <b>e-learning</b></li><li>Ogni <b>5 anni</b>, per almeno <b>6 ore</b></li><li>Con il modulo cantieri si aggiornano anche <b>quei temi</b></li><li>Chi fa anche l’RSPP si aggiorna per <b>8 ore</b></li><li>Se non si forma, è prevista una <b>sanzione penale</b></li></ul><p class=\"nota\"><b>In breve.</b> Il datore di lavoro non deve solo formare gli altri: deve formarsi anche lui. Prima il Testo Unico chiedeva un corso solo a chi faceva l’RSPP in prima persona. Dal dicembre 2021 l’obbligo vale per tutti i datori di lavoro. Nominare un RSPP non basta per evitare il corso.</p><p class=\"nota\"><b>Esempio.</b> In un Comune il datore di lavoro è un dirigente. Ha un bravo RSPP esterno, ma il corso deve farlo anche lui. Altrimenti come può capire se il DVR che firma è fatto bene?</p>",
+     "sintesi": "Il corso · Il rinnovo",
+     "html": "<p><b>Il corso</b></p><ul><li>Vale per <b>tutti</b> i datori di lavoro, anche se hanno un RSPP</li><li>Dura almeno <b>16 ore</b></li><li>Va concluso entro <b>maggio 2027</b></li><li>Per l’impresa affidataria nei cantieri: <b>6 ore in più</b></li><li>In aula, in videoconferenza o anche in <b>e-learning</b></li></ul><p><b>Il rinnovo</b></p><ul><li>Ogni <b>5 anni</b>, per almeno <b>6 ore</b></li><li>Con il modulo cantieri si aggiornano anche <b>quei temi</b></li><li>Chi fa anche l’RSPP si aggiorna per <b>8 ore</b></li><li>Se non si forma, è prevista una <b>sanzione penale</b></li></ul><p class=\"nota\"><b>In breve.</b> Il datore di lavoro non deve solo formare gli altri: deve formarsi anche lui. Prima il Testo Unico chiedeva un corso solo a chi faceva l’RSPP in prima persona. Dal dicembre 2021 l’obbligo vale per tutti i datori di lavoro. Nominare un RSPP non basta per evitare il corso.</p><p class=\"nota\"><b>Esempio.</b> In un Comune il datore di lavoro è un dirigente. Ha un bravo RSPP esterno, ma il corso deve farlo anche lui. Altrimenti come può capire se il DVR che firma è fatto bene?</p>",
      "ricorda": [
       "Vale per tutti i datori di lavoro, anche se hanno un RSPP",
       "Dura almeno 16 ore",
@@ -378,8 +378,8 @@ window.TEORIA = {
     },
     {
      "titolo": "Il preposto: corso e rinnovo",
-     "sintesi": "Il rinnovo",
-     "html": "<ul><li>Si aggiunge al corso da <b>lavoratore</b>, non lo sostituisce</li><li>Dura almeno <b>12 ore</b>: prima erano 8</li><li>In aula o in videoconferenza, <b>non in e-learning</b></li><li><b>Il rinnovo</b>: Al datore di lavoro spetta provvedere al corso</li><li>Ogni <b>2 anni</b>, per almeno <b>6 ore</b></li><li>Anche prima, se cambiano o nascono <b>nuovi rischi</b></li><li>Non vale l’aggiornamento da lavoratore: ne serve uno <b>da preposto</b></li><li>Corso più vecchio di due anni a maggio 2025: rinnovo da fare entro <b>maggio 2026</b></li></ul><p class=\"nota\"><b>In breve.</b> Il preposto deve frequentare un corso tutto suo. Prima fa la formazione da lavoratore, come tutti. Il rinnovo è ogni due anni, con almeno sei ore. È più frequente degli altri, perché il preposto è quello che sta sul campo. Va rifatto anche prima, se cambiano i rischi.</p><p class=\"nota\"><b>Esempio.</b> Marco coordina la squadra della manutenzione da quattro anni. Ha fatto il corso all’inizio e poi più nulla. Il suo aggiornamento è scaduto: deve segnalarlo, e il datore di lavoro deve provvedere subito.</p>",
+     "sintesi": "Il corso · Il rinnovo",
+     "html": "<p><b>Il corso</b></p><ul><li>Si aggiunge al corso da <b>lavoratore</b>, non lo sostituisce</li><li>Dura almeno <b>12 ore</b>: prima erano 8</li><li>In aula o in videoconferenza, <b>non in e-learning</b></li><li>Al datore di lavoro spetta provvedere al corso</li></ul><p><b>Il rinnovo</b></p><ul><li>Ogni <b>2 anni</b>, per almeno <b>6 ore</b></li><li>Anche prima, se cambiano o nascono <b>nuovi rischi</b></li><li>Non vale l’aggiornamento da lavoratore: ne serve uno <b>da preposto</b></li><li>Corso più vecchio di due anni a maggio 2025: rinnovo da fare entro <b>maggio 2026</b></li></ul><p class=\"nota\"><b>In breve.</b> Il preposto deve frequentare un corso tutto suo. Prima fa la formazione da lavoratore, come tutti. Il rinnovo è ogni due anni, con almeno sei ore. È più frequente degli altri, perché il preposto è quello che sta sul campo. Va rifatto anche prima, se cambiano i rischi.</p><p class=\"nota\"><b>Esempio.</b> Marco coordina la squadra della manutenzione da quattro anni. Ha fatto il corso all’inizio e poi più nulla. Il suo aggiornamento è scaduto: deve segnalarlo, e il datore di lavoro deve provvedere subito.</p>",
      "ricorda": [
       "Si aggiunge al corso da lavoratore, non lo sostituisce",
       "Dura almeno 12 ore: prima erano 8",
@@ -438,8 +438,8 @@ window.TEORIA = {
     },
     {
      "titolo": "Datore di lavoro e RSPP: divieti e condizioni",
-     "sintesi": "Centrali termoelettricheImpianti e laboratori nucleariCave e miniereFabbriche e depositi di esplosiviLe condizioni, quando può",
-     "html": "<ul><li>Aziende a rischio di <b>incidente rilevante</b>, come certi impianti chimici</li><li><b>Centrali termoelettriche</b></li><li>Impianti e laboratori <b>nucleari</b></li><li><b>Cave e miniere</b></li><li>Fabbriche e depositi di <b>esplosivi</b></li><li><b>Le condizioni, quando può</b>: Ospedali e case di cura con <b>oltre 50 lavoratori</b></li><li>Informa <b>prima</b> l’RLS</li><li>Ha fatto il corso di tutti i datori di lavoro: <b>16 ore</b></li><li>Segue il modulo per fare l’RSPP: <b>8 ore</b></li><li>In agricoltura, pesca, edilizia e chimica: un <b>modulo in più</b>, di 12 o 16 ore</li><li>Si aggiorna: <b>8 ore ogni 5 anni</b></li></ul><p class=\"nota\"><b>In breve.</b> Ci sono aziende in cui il datore di lavoro non può mai fare l’RSPP, perché i rischi sono troppo alti: impianti a rischio di incidente rilevante, centrali, impianti nucleari, cave e miniere, esplosivi, ospedali e case di cura con più di cinquanta lavoratori. Dove può, deve rispettare alcune condizioni.</p><p class=\"nota\"><b>Esempio.</b> Anna ha un negozio con cinque commessi e fa lei l’RSPP. Non ha mai frequentato il corso. Se arriva un controllo, rischia una sanzione.</p>",
+     "sintesi": "",
+     "html": "<p><b>Quando non può mai</b></p><ul><li>Aziende a rischio di <b>incidente rilevante</b>, come certi impianti chimici</li><li><b>Centrali termoelettriche</b></li><li>Impianti e laboratori <b>nucleari</b></li><li><b>Cave e miniere</b></li><li>Fabbriche e depositi di <b>esplosivi</b></li><li>Ospedali e case di cura con <b>oltre 50 lavoratori</b></li></ul><p><b>Le condizioni, quando può</b></p><ul><li>Informa <b>prima</b> l’RLS</li><li>Ha fatto il corso di tutti i datori di lavoro: <b>16 ore</b></li><li>Segue il modulo per fare l’RSPP: <b>8 ore</b></li><li>In agricoltura, pesca, edilizia e chimica: un <b>modulo in più</b>, di 12 o 16 ore</li><li>Si aggiorna: <b>8 ore ogni 5 anni</b></li></ul><p class=\"nota\"><b>In breve.</b> Ci sono aziende in cui il datore di lavoro non può mai fare l’RSPP, perché i rischi sono troppo alti: impianti a rischio di incidente rilevante, centrali, impianti nucleari, cave e miniere, esplosivi, ospedali e case di cura con più di cinquanta lavoratori. Dove può, deve rispettare alcune condizioni.</p><p class=\"nota\"><b>Esempio.</b> Anna ha un negozio con cinque commessi e fa lei l’RSPP. Non ha mai frequentato il corso. Se arriva un controllo, rischia una sanzione.</p>",
      "ricorda": [
       "Aziende a rischio di incidente rilevante, come certi impianti chimici",
       "Centrali termoelettriche",
@@ -558,8 +558,8 @@ window.TEORIA = {
     },
     {
      "titolo": "Quanti addetti servono, e dove devono essere",
-     "sintesi": "Dove: sul posto, non a casa",
-     "html": "<ul><li>La legge <b>non fissa un numero uguale per tutti</b>, salvo casi particolari</li><li>Contano <b>dimensioni e rischi</b> del luogo di lavoro</li><li>Contano le <b>persone presenti</b>, anche utenti e pubblico</li><li>Il numero deve coprire <b>turni, ferie, malattie</b> e altre assenze</li><li><b>Dove: sul posto, non a casa</b>: È scritto nel <b>piano di emergenza</b>, quando è obbligatorio</li><li>In <b>ogni turno</b>, finché c’è qualcuno al lavoro</li><li>In <b>ogni sede</b>, e abbastanza vicini a ogni piano</li><li>Presenti di persona: <b>non basta il telefono</b></li><li>Riconoscibili: nomi noti a tutti</li><li>Con <b>attrezzature adeguate</b> a portata di mano</li></ul><p class=\"nota\"><b>In breve.</b> Quanti addetti servono? Molti pensano che la legge dia un numero fisso, per esempio uno ogni dieci lavoratori. Dice che devono essere in numero sufficiente, secondo le dimensioni e i rischi del luogo di lavoro. Il decreto antincendio aggiunge che si contano anche i turni e le assenze prevedibili.</p><p class=\"nota\"><b>Esempio.</b> Un ufficio comunale su due piani ha due addetti, tutti e due al piano terra e tutti e due al mattino. Il pomeriggio non c’è nessuno. Sulla carta gli addetti ci sono, ma metà della giornata resta scoperta. Servono altri addetti, divisi tra piani e turni.</p>",
+     "sintesi": "Quanti: si decide caso per caso · Dove: sul posto, non a casa",
+     "html": "<p><b>Quanti: si decide caso per caso</b></p><ul><li>La legge <b>non fissa un numero uguale per tutti</b>, salvo casi particolari</li><li>Contano <b>dimensioni e rischi</b> del luogo di lavoro</li><li>Contano le <b>persone presenti</b>, anche utenti e pubblico</li><li>Il numero deve coprire <b>turni, ferie, malattie</b> e altre assenze</li><li>È scritto nel <b>piano di emergenza</b>, quando è obbligatorio</li></ul><p><b>Dove: sul posto, non a casa</b></p><ul><li>In <b>ogni turno</b>, finché c’è qualcuno al lavoro</li><li>In <b>ogni sede</b>, e abbastanza vicini a ogni piano</li><li>Presenti di persona: <b>non basta il telefono</b></li><li>Riconoscibili: nomi noti a tutti</li><li>Con <b>attrezzature adeguate</b> a portata di mano</li></ul><p class=\"nota\"><b>In breve.</b> Quanti addetti servono? Molti pensano che la legge dia un numero fisso, per esempio uno ogni dieci lavoratori. Dice che devono essere in numero sufficiente, secondo le dimensioni e i rischi del luogo di lavoro. Il decreto antincendio aggiunge che si contano anche i turni e le assenze prevedibili.</p><p class=\"nota\"><b>Esempio.</b> Un ufficio comunale su due piani ha due addetti, tutti e due al piano terra e tutti e due al mattino. Il pomeriggio non c’è nessuno. Sulla carta gli addetti ci sono, ma metà della giornata resta scoperta. Servono altri addetti, divisi tra piani e turni.</p>",
      "ricorda": [
       "La legge non fissa un numero uguale per tutti, salvo casi particolari",
       "Contano dimensioni e rischi del luogo di lavoro",
@@ -716,8 +716,8 @@ window.TEORIA = {
     },
     {
      "titolo": "Probabilità e danno: le due scale",
-     "sintesi": "Improbabile: solo per una somma di circostanze rarePoco probabile: si conoscono rarissimi casiProbabile: è già successo qualche voltaD · il danno",
-     "html": "<ul><li><b>Improbabile:</b> solo per una somma di circostanze rare</li><li><b>Poco probabile:</b> si conoscono rarissimi casi</li><li><b>Probabile:</b> è già successo qualche volta</li><li><b>D · il danno</b>: <b>Altamente probabile:</b> è già successo qui o in realtà simili</li><li><b>Lieve:</b> si guarisce in fretta</li><li><b>Medio:</b> qualche giorno o settimana di assenza</li><li><b>Grave:</b> invalidità parziale o effetti lunghi</li><li><b>Gravissimo:</b> morte o invalidità totale</li></ul><p class=\"nota\"><b>In breve.</b> Il metodo più diffuso è una formula semplice: R uguale P per D. Il rischio è il prodotto della probabilità per il danno.</p>",
+     "sintesi": "",
+     "html": "<p><b>P · la probabilità</b></p><ul><li><b>Improbabile:</b> solo per una somma di circostanze rare</li><li><b>Poco probabile:</b> si conoscono rarissimi casi</li><li><b>Probabile:</b> è già successo qualche volta</li><li><b>Altamente probabile:</b> è già successo qui o in realtà simili</li></ul><p><b>D · il danno</b></p><ul><li><b>Lieve:</b> si guarisce in fretta</li><li><b>Medio:</b> qualche giorno o settimana di assenza</li><li><b>Grave:</b> invalidità parziale o effetti lunghi</li><li><b>Gravissimo:</b> morte o invalidità totale</li></ul><p class=\"nota\"><b>In breve.</b> Il metodo più diffuso è una formula semplice: R uguale P per D. Il rischio è il prodotto della probabilità per il danno.</p>",
      "ricorda": [
       "Improbabile: solo per una somma di circostanze rare",
       "Poco probabile: si conoscono rarissimi casi",
@@ -766,8 +766,8 @@ window.TEORIA = {
     },
     {
      "titolo": "Le misure generali di tutela: l’elenco (art. 15)",
-     "sintesi": "Informare, formare, partecipare",
-     "html": "<ul><li>Eliminare i rischi o ridurli al minimo</li><li>Sostituire ciò che è pericoloso</li><li>Ridurre al minimo le persone esposte</li><li><b>Informare, formare, partecipare</b>: Protezioni collettive prima di quelle individuali</li><li>Informazione e formazione per tutti</li><li>Istruzioni chiare e coinvolgimento dei lavoratori</li><li>Misure di emergenza: primo soccorso, incendio, evacuazione</li><li>Segnaletica e manutenzione regolare</li></ul><p class=\"nota\"><b>In breve.</b> La terza idea è adattare il lavoro all’uomo, e non l’uomo al lavoro. Posti di lavoro, attrezzature e metodi devono essere comodi e adatti al corpo umano, in particolare per ridurre i danni del lavoro monotono e ripetitivo. Non è la persona che deve piegarsi alle esigenze della macchina o dell’organizzazione, ma il contrario.</p><p class=\"nota\"><b>Esempio.</b> Un call center decide di riorganizzare le postazioni: sedie regolabili, schermi alla giusta altezza, pause programmate, alternanza tra chiamate in entrata e attività di back office per ridurre la ripetitività.</p>",
+     "sintesi": "Combattere i rischi alla fonte · Informare, formare, partecipare",
+     "html": "<p><b>Combattere i rischi alla fonte</b></p><ul><li>Eliminare i rischi o ridurli al minimo</li><li>Sostituire ciò che è pericoloso</li><li>Ridurre al minimo le persone esposte</li><li>Protezioni collettive prima di quelle individuali</li></ul><p><b>Informare, formare, partecipare</b></p><ul><li>Informazione e formazione per tutti</li><li>Istruzioni chiare e coinvolgimento dei lavoratori</li><li>Misure di emergenza: primo soccorso, incendio, evacuazione</li><li>Segnaletica e manutenzione regolare</li></ul><p class=\"nota\"><b>In breve.</b> La terza idea è adattare il lavoro all’uomo, e non l’uomo al lavoro. Posti di lavoro, attrezzature e metodi devono essere comodi e adatti al corpo umano, in particolare per ridurre i danni del lavoro monotono e ripetitivo. Non è la persona che deve piegarsi alle esigenze della macchina o dell’organizzazione, ma il contrario.</p><p class=\"nota\"><b>Esempio.</b> Un call center decide di riorganizzare le postazioni: sedie regolabili, schermi alla giusta altezza, pause programmate, alternanza tra chiamate in entrata e attività di back office per ridurre la ripetitività.</p>",
      "ricorda": [
       "Eliminare i rischi o ridurli al minimo",
       "Sostituire ciò che è pericoloso",
@@ -960,12 +960,12 @@ window.TEORIA = {
     },
     {
      "titolo": "Infortunio in itinere: quando vale",
-     "sintesi": "Le quattro condizioni",
-     "html": "<ul><li>Casa-lavoro, <b>andata e ritorno</b></li><li>Tra <b>due luoghi di lavoro</b>, se hai più rapporti di lavoro</li><li><b>Le quattro condizioni</b>: Dal lavoro al posto dove <b>mangi di solito</b>, se manca la mensa</li><li>Il percorso è quello <b>normale</b></li><li>L’orario è <b>compatibile</b> con il lavoro</li><li>Il <b>mezzo</b> è uno di quelli coperti</li><li>Nessuna <b>deviazione personale</b></li></ul><p class=\"nota\"><b>In breve.</b> In itinere vuol dire durante il tragitto. Il percorso deve essere quello normale. Non per forza il più corto, ma quello che una persona ragionevole farebbe per arrivare al lavoro. Anche l’orario deve essere compatibile: chi si fa male tre ore dopo la fine del turno, senza un motivo, difficilmente è coperto.</p>",
+     "sintesi": "I tre tragitti coperti · Le quattro condizioni",
+     "html": "<p><b>I tre tragitti coperti</b></p><ul><li>Casa-lavoro, <b>andata e ritorno</b></li><li>Tra <b>due luoghi di lavoro</b>, se hai più rapporti di lavoro</li><li>Dal lavoro al posto dove <b>mangi di solito</b>, se manca la mensa</li></ul><p><b>Le quattro condizioni</b></p><ul><li>Il percorso è quello <b>normale</b></li><li>L’orario è <b>compatibile</b> con il lavoro</li><li>Il <b>mezzo</b> è uno di quelli coperti</li><li>Nessuna <b>deviazione personale</b></li></ul><p class=\"nota\"><b>In breve.</b> In itinere vuol dire durante il tragitto. Il percorso deve essere quello normale. Non per forza il più corto, ma quello che una persona ragionevole farebbe per arrivare al lavoro. Anche l’orario deve essere compatibile: chi si fa male tre ore dopo la fine del turno, senza un motivo, difficilmente è coperto.</p>",
      "ricorda": [
       "Casa-lavoro, andata e ritorno",
       "Tra due luoghi di lavoro, se hai più rapporti di lavoro",
-      "Le quattro condizioni: Dal lavoro al posto dove mangi di solito, se manca la mensa"
+      "Dal lavoro al posto dove mangi di solito, se manca la mensa"
      ]
     },
     {
@@ -980,8 +980,8 @@ window.TEORIA = {
     },
     {
      "titolo": "Deviazioni e soste: quando si perde la tutela",
-     "sintesi": "Forza maggiore: un guasto, una strada chiusaEsigenze urgenti: un malore, un bisogno fisiologicoObblighi di legge: soccorrere un feritoFigli a scuola: sì, valutato caso per casoLa tutela si perde",
-     "html": "<ul><li>Te lo ha chiesto il <b>datore di lavoro</b></li><li><b>Forza maggiore:</b> un guasto, una strada chiusa</li><li><b>Esigenze urgenti:</b> un malore, un bisogno fisiologico</li><li><b>Obblighi di legge:</b> soccorrere un ferito</li><li><b>Figli a scuola:</b> sì, valutato caso per caso</li><li><b>La tutela si perde</b>: <b>Sosta breve</b> che non cambia i rischi</li><li>Spesa, palestra, amici: <b>motivi personali</b></li><li><b>Sosta lunga</b> non necessaria</li><li>Strada più lunga <b>per scelta</b></li><li><b>Alcol o droghe</b> alla guida</li><li><b>Guida senza patente</b></li></ul><p class=\"nota\"><b>In breve.</b> Il tragitto deve collegare casa e lavoro senza interruzioni per motivi personali. Chi si ferma in palestra e poi ha un incidente non è coperto. Alcune deviazioni però sono necessarie, e la tutela resta. Per esempio un guasto all’auto, una strada chiusa, un malore, fermarsi a soccorrere un ferito.</p>",
+     "sintesi": "",
+     "html": "<p><b>La tutela resta</b></p><ul><li>Te lo ha chiesto il <b>datore di lavoro</b></li><li><b>Forza maggiore:</b> un guasto, una strada chiusa</li><li><b>Esigenze urgenti:</b> un malore, un bisogno fisiologico</li><li><b>Obblighi di legge:</b> soccorrere un ferito</li><li><b>Figli a scuola:</b> sì, valutato caso per caso</li><li><b>Sosta breve</b> che non cambia i rischi</li></ul><p><b>La tutela si perde</b></p><ul><li>Spesa, palestra, amici: <b>motivi personali</b></li><li><b>Sosta lunga</b> non necessaria</li><li>Strada più lunga <b>per scelta</b></li><li><b>Alcol o droghe</b> alla guida</li><li><b>Guida senza patente</b></li></ul><p class=\"nota\"><b>In breve.</b> Il tragitto deve collegare casa e lavoro senza interruzioni per motivi personali. Chi si ferma in palestra e poi ha un incidente non è coperto. Alcune deviazioni però sono necessarie, e la tutela resta. Per esempio un guasto all’auto, una strada chiusa, un malore, fermarsi a soccorrere un ferito.</p>",
      "ricorda": [
       "Te lo ha chiesto il datore di lavoro",
       "Forza maggiore: un guasto, una strada chiusa",
@@ -1060,8 +1060,8 @@ window.TEORIA = {
     },
     {
      "titolo": "È facile farselo riconoscere?",
-     "sintesi": "Che cosa complica",
-     "html": "<ul><li>La denuncia fatta subito</li><li>Testimoni e referti con la data giusta</li><li>La malattia e il lavoro sono in tabella</li><li><b>Che cosa complica</b>: Le visite del medico competente</li><li>Avvisare in ritardo</li><li>Un rischio solo occasionale</li><li>Molti anni da quando si è smesso</li><li>Altre cause: sport, età, altre malattie</li></ul><p class=\"nota\"><b>In breve.</b> Due infortuni sul lavoro su tre vengono riconosciuti. Per le malattie professionali si scende a circa la metà delle pratiche chiuse. Le due percentuali non si calcolano nello stesso modo, ma la differenza è chiara. Il motivo è la prova. L’infortunio ha una data.</p><p class=\"nota\"><b>Esempio.</b> Marco e Anna hanno la stessa ernia. Marco ha avvisato subito, il DVR parla dei carichi, le visite del medico competente descrivono il mal di schiena da anni. Anna non ha mai detto niente a nessuno. Il lavoro è lo stesso, ma la pratica di Marco è molto più forte.</p>",
+     "sintesi": "Che cosa aiuta · Che cosa complica",
+     "html": "<p><b>Che cosa aiuta</b></p><ul><li>La denuncia fatta subito</li><li>Testimoni e referti con la data giusta</li><li>La malattia e il lavoro sono in tabella</li><li>Le visite del medico competente</li></ul><p><b>Che cosa complica</b></p><ul><li>Avvisare in ritardo</li><li>Un rischio solo occasionale</li><li>Molti anni da quando si è smesso</li><li>Altre cause: sport, età, altre malattie</li></ul><p class=\"nota\"><b>In breve.</b> Due infortuni sul lavoro su tre vengono riconosciuti. Per le malattie professionali si scende a circa la metà delle pratiche chiuse. Le due percentuali non si calcolano nello stesso modo, ma la differenza è chiara. Il motivo è la prova. L’infortunio ha una data.</p><p class=\"nota\"><b>Esempio.</b> Marco e Anna hanno la stessa ernia. Marco ha avvisato subito, il DVR parla dei carichi, le visite del medico competente descrivono il mal di schiena da anni. Anna non ha mai detto niente a nessuno. Il lavoro è lo stesso, ma la pratica di Marco è molto più forte.</p>",
      "ricorda": [
       "La denuncia fatta subito",
       "Testimoni e referti con la data giusta",
@@ -1105,8 +1105,8 @@ window.TEORIA = {
     },
     {
      "titolo": "Quando si ammala la mente: infortunio o malattia?",
-     "sintesi": "Malattia professionale psichica",
-     "html": "<ul><li>Nasce da un <b>fatto preciso</b>: aggressione, rapina, minaccia grave</li><li>Può causare uno shock o un <b>disturbo post-traumatico</b></li><li>Vai al <b>pronto soccorso</b> e racconta che è successo al lavoro</li><li><b>Malattia professionale psichica</b>: Danno permanente: fino al <b>6%</b> se moderato, al <b>15%</b> se grave</li><li>Nasce da condizioni di lavoro durate <b>mesi o anni</b></li><li>Può causare <b>ansia, depressione</b>, disturbo dell’adattamento</li><li><b>Non è in tabella:</b> il legame con il lavoro lo provi tu</li><li>Nel 2025 le denunce sono state <b>poco più di 600</b></li></ul><p class=\"nota\"><b>In breve.</b> La tutela dell’INAIL non riguarda solo il corpo. Riguarda anche la mente. La domanda da farsi è: c’è stato un giorno preciso? Se un utente vi minaccia con un oggetto e da allora non dormite più, è un infortunio. Va denunciato come una frattura, anche se non c’è un graffio.</p><p class=\"nota\"><b>Esempio.</b> Giulia lavora allo sportello. Un utente rovescia il banco e la insulta. Lei non è ferita e torna a casa. Dopo una settimana ha attacchi di panico. Se quel giorno non ha segnalato niente, sarà difficile collegare le due cose.</p>",
+     "sintesi": "Infortunio psichico · Malattia professionale psichica",
+     "html": "<p><b>Infortunio psichico</b></p><ul><li>Nasce da un <b>fatto preciso</b>: aggressione, rapina, minaccia grave</li><li>Può causare uno shock o un <b>disturbo post-traumatico</b></li><li>Vai al <b>pronto soccorso</b> e racconta che è successo al lavoro</li><li>Danno permanente: fino al <b>6%</b> se moderato, al <b>15%</b> se grave</li></ul><p><b>Malattia professionale psichica</b></p><ul><li>Nasce da condizioni di lavoro durate <b>mesi o anni</b></li><li>Può causare <b>ansia, depressione</b>, disturbo dell’adattamento</li><li><b>Non è in tabella:</b> il legame con il lavoro lo provi tu</li><li>Nel 2025 le denunce sono state <b>poco più di 600</b></li></ul><p class=\"nota\"><b>In breve.</b> La tutela dell’INAIL non riguarda solo il corpo. Riguarda anche la mente. La domanda da farsi è: c’è stato un giorno preciso? Se un utente vi minaccia con un oggetto e da allora non dormite più, è un infortunio. Va denunciato come una frattura, anche se non c’è un graffio.</p><p class=\"nota\"><b>Esempio.</b> Giulia lavora allo sportello. Un utente rovescia il banco e la insulta. Lei non è ferita e torna a casa. Dopo una settimana ha attacchi di panico. Se quel giorno non ha segnalato niente, sarà difficile collegare le due cose.</p>",
      "ricorda": [
       "Nasce da un fatto preciso: aggressione, rapina, minaccia grave",
       "Può causare uno shock o un disturbo post-traumatico",
@@ -1320,6 +1320,21 @@ window.TEORIA = {
    "test": "test.html?u=6",
    "schede": [
     {
+     "titolo": "Tutti i rischi del corso, in ordine",
+     "sintesi": "Ogni colore è un’unità: i rischi sono nell’ordine in cui li vediamo",
+     "html": "<ul><li>Luoghi di lavoro e cadute · capitolo 6</li><li>Radon, amianto, legionella · capitolo 6</li><li>Scale e altezza · capitolo 6</li><li>Elettrico · capitolo 6</li><li>Oggetti e macchine d’ufficio · capitolo 6</li><li>Videoterminali (VDT) e lavoro da casa · capitolo 6</li><li>Movimentazione dei carichi · capitolo 6</li><li>Caldo, freddo e aria · capitolo 6</li><li>Fisico: rumore e luce · capitolo 6</li><li>Chimico · capitolo 7</li><li>Biologico · capitolo 7</li><li>Alcol, sostanze e farmaci · capitolo 7</li><li>Alimenti · capitolo 7</li><li>Stress, burnout, mobbing · capitolo 8</li><li>Aggressioni e molestie · capitolo 8</li><li>Persone più esposte · capitolo 8</li><li>Incendio ed emergenze · capitolo 9</li><li>Interferenze con le ditte · capitolo 10</li><li>Movimentazione delle persone · capitolo 11</li><li>Uscite e guida · capitolo 11</li><li>Lavoro all’aperto e attrezzature · capitolo 12</li><li>Orari, turni e fatica · capitolo 13</li><li>Intelligenza artificiale · capitolo 13</li><li>I più rari: nella scheda dopo</li></ul><p class=\"nota\"><b>In breve.</b> Questi sono i rischi del corso, nell’ordine in cui li vediamo. Ogni colore è un’unità. Unità 6, gli ambienti e i rischi fisici. I luoghi di lavoro e le cadute. I rischi degli edifici: radon, amianto e legionella. Gli oggetti e le macchine d’ufficio. I videoterminali, che trovate scritti anche con la sigla VDT, e il lavoro da casa.</p><p class=\"nota\"><b>Esempio.</b> Anna lavora allo sportello e dice: «Io rischi non ne ho». Poi guarda l’elenco: il computer, lo stress, gli utenti arrabbiati, il pavimento bagnato quando piove, la scatola di pratiche in alto. In un minuto è arrivata a cinque.</p>"
+    },
+    {
+     "titolo": "I rischi più rari, da riconoscere",
+     "sintesi": "D.Lgs. 81/2008, Titoli VI, VIII, IX e XI · D.P.R. 177/2011 per gli spazi confinati",
+     "html": "<ul><li><b>Vibrazioni</b>: Decespugliatori, trapani, mezzi: mani, braccia e schiena</li><li><b>Movimenti ripetuti</b>: Lo stesso gesto per ore: polso, gomito e spalla</li><li><b>Campi elettromagnetici</b>: Antenne e grandi impianti. Hai un pacemaker? Dillo prima</li><li><b>Luce artificiale pericolosa</b>: Saldatura, laser, lampade UV: occhi e pelle</li><li><b>Sostanze cancerogene</b>: Gas di scarico diesel, polvere di legno duro, amianto</li><li><b>Esplosione</b>: Gas, vapori e polveri in un locale chiuso, vicino a una scintilla</li><li><b>Spazi chiusi</b>: Pozzetti, cisterne, fogne: non si entra mai, nemmeno per aiutare</li><li><b>Lavorare da soli</b>: Sedi isolate: qualcuno deve sapere dove sei e quando torni</li></ul><p>In ufficio capitano poco. Dove ci sono, devono essere nel DVR e serve una formazione dedicata.</p><p class=\"nota\"><b>In breve.</b> Ci sono rischi che in un ufficio si vedono poco. Ma nei servizi tecnici, nei cantieri o in una ditta che lavora per voi possono esserci. Non serve saperli gestire: serve riconoscerli e fermarsi. Le vibrazioni: decespugliatori, trapani, mezzi che sobbalzano. Alla lunga fanno male a mani, braccia e schiena.</p><p class=\"nota\"><b>Esempio.</b> Un operaio scende in un pozzetto per recuperare un attrezzo e si accascia. Il collega sta per scendere. Si ferma, chiama il 112 e resta fuori. È la decisione più difficile, ed è quella che salva.</p>",
+     "ricorda": [
+      "Vibrazioni: Decespugliatori, trapani, mezzi: mani, braccia e schiena",
+      "Movimenti ripetuti: Lo stesso gesto per ore: polso, gomito e spalla",
+      "Campi elettromagnetici: Antenne e grandi impianti. Hai un pacemaker? Dillo prima"
+     ]
+    },
+    {
      "titolo": "Luoghi di lavoro e cadute in piano",
      "sintesi": "Titolo II e Allegato IV · I pericoli più frequenti · Misure",
      "html": "<ul><li><b>Titolo II e Allegato IV</b>: Pavimenti, passaggi, vie di esodo, illuminazione, servizi: requisiti minimi</li><li><b>I pericoli più frequenti</b>: Pavimenti bagnati o lucidi, dislivelli, cavi, tappeti, oggetti a terra, scarsa luce</li><li><b>Misure</b>: Ordine e pulizia · segnalare il bagnato · calzature chiuse e antiscivolo · non correre · tenere il corrimano</li><li><b>Vie di esodo</b>: Sempre libere: mai scatoloni davanti alle uscite di emergenza</li></ul><p class=\"nota\"><b>In breve.</b> Le statistiche lo mostrano sempre: le cadute, insieme agli urti e agli sforzi, sono tra gli infortuni più frequenti. Succede in tutti i settori, anche in quelli considerati poco rischiosi, come gli uffici.</p>",
@@ -1332,7 +1347,7 @@ window.TEORIA = {
     {
      "titolo": "Com’è fatto un luogo di lavoro in regola",
      "sintesi": "Art. 63 e Allegato IV",
-     "html": "<ul><li><b>Spazio</b>: Almeno 2 m² e 10 m³ a testa; soffitto a 3 metri, negli uffici quello delle regole urbanistiche</li><li><b>Pavimenti</b>: Stabili, antiscivolo, senza buche</li><li><b>Aria</b>: Aria pulita a sufficienza; condizionatori puliti e controllati</li><li><b>Temperatura</b>: Adatta al lavoro che si fa, con tende o schermi al sole</li><li><b>Luce</b>: Naturale quanto basta, più luce artificiale e di emergenza</li><li><b>Uscite</b>: Vie di esodo libere, segnalate, porte facili da aprire</li><li><b>Vetri e porte trasparenti</b>: Segnalati ad altezza degli occhi, per non sbatterci contro</li><li><b>Servizi</b>: Acqua da bere, bagni e lavandini puliti</li></ul><p class=\"nota\"><b>In breve.</b> Com’è fatto un luogo di lavoro in regola? La legge ha un allegato intero che lo descrive. Almeno due metri quadrati e dieci metri cubi per ogni persona, con il soffitto alto almeno tre metri. Questa regola vale nelle aziende con più di cinque lavoratori, e sempre quando ci sono le visite mediche obbligatorie.</p><p class=\"nota\"><b>Esempio.</b> Un’impiegata viene spostata per tre mesi nell’archivio seminterrato, senza finestre. Non fa polemica: chiede al responsabile e all’RLS se quel locale è stato valutato per lavorarci. È la domanda giusta.</p>",
+     "html": "<ul><li><b>Spazio</b>: Almeno 2 m² e 10 m³ a testa; soffitto a 3 metri, negli uffici quello delle regole urbanistiche</li><li><b>Pavimenti</b>: Stabili, antiscivolo, senza buche</li><li><b>Aria</b>: Aria pulita a sufficienza; condizionatori puliti e controllati</li><li><b>Temperatura</b>: Adatta al lavoro che si fa, con tende o schermi al sole</li><li><b>Luce</b>: Naturale quanto basta, più luce artificiale e di emergenza</li><li><b>Uscite</b>: Vie di esodo libere, segnalate, porte facili da aprire</li><li><b>Vetri e porte trasparenti</b>: Segnalati ad altezza degli occhi, per non sbatterci contro</li><li><b>Servizi</b>: Acqua da bere, bagni e lavandini puliti</li></ul><p class=\"nota\"><b>In breve.</b> Com’è fatto un luogo di lavoro in regola? La legge ha un allegato intero che lo descrive. Almeno due metri quadrati e dieci metri cubi per ogni persona, con il soffitto alto almeno tre metri. Questa regola vale nelle aziende con più di cinque lavoratori, e sempre quando ci sono le visite mediche obbligatorie.</p><p class=\"nota\"><b>Esempio.</b> In biblioteca arrivano venti scatoloni di libri donati e qualcuno chiede a due volontari di appoggiarli davanti all’uscita di emergenza, solo fino a domani. I volontari si fermano e avvisano l’Operatore Locale di Progetto, che trova un’altra stanza. Se quella sera scoppia un incendio, l’uscita è libera.</p>",
      "ricorda": [
       "Spazio: Almeno 2 m² e 10 m³ a testa; soffitto a 3 metri, negli uffici quello delle regole urbanistiche",
       "Pavimenti: Stabili, antiscivolo, senza buche",
@@ -1370,6 +1385,46 @@ window.TEORIA = {
      ]
     },
     {
+     "titolo": "Radon: che cosa fa al corpo",
+     "sintesi": "Non fa male subito: fa male a chi ci resta per anni",
+     "html": "<p><b>Nel breve periodo</b></p><ul><li>Non si sente <b>niente</b></li><li>Nessun odore, nessun colore, nessuna tosse</li><li>Nessun esame lo rivela: si misura <b>l’aria</b>, non la persona</li></ul><p><b>Nel lungo periodo</b></p><ul><li>Le particelle si fermano nei <b>polmoni</b></li><li>Le radiazioni rovinano il <b>DNA</b> delle cellule</li><li>Dopo anni, anche decenni: <b>tumore al polmone</b></li></ul><p><b>Quanto rischio dipende da</b></p><ul><li>Quanto radon c’è</li><li>Quanti anni ci passo</li><li><b>Se fumo:</b> con il radon il rischio si moltiplica</li></ul><p>È la seconda causa di tumore al polmone dopo il fumo: in Italia circa 3.400 casi l’anno (stima dell’Istituto Superiore di Sanità).</p><p class=\"nota\"><b>In breve.</b> Prima domanda: se nella mia stanza c’è il radon, me ne accorgo? Che cosa succede nel corpo? Nel breve periodo non si avverte nulla: niente odore, niente tosse, niente mal di testa. Per questo nessuno se ne accorge, e l’unico modo per saperlo è misurare. Nel lungo periodo il danno si accumula.</p><p class=\"nota\"><b>Esempio.</b> Due colleghi lavorano da vent’anni nello stesso seminterrato. Uno fuma, l’altro no. Hanno respirato la stessa aria, ma non corrono lo stesso rischio: quello di chi fuma è molto più alto.</p>",
+     "ricorda": [
+      "Non si sente niente",
+      "Nessun odore, nessun colore, nessuna tosse",
+      "Nessun esame lo rivela: si misura l’aria, non la persona"
+     ]
+    },
+    {
+     "titolo": "Radon: dove si misura e ogni quanto",
+     "sintesi": "D.Lgs. 101/2020, artt. 16-17 · Legge regionale Puglia 30/2016, art. 4 · Livello di riferimento: 300 Bq/m³",
+     "html": "<p><b>Dove è obbligatorio</b></p><ul><li>Locali <b>sotterranei</b>: sempre</li><li><b>Seminterrati e piani terra</b>: nei Comuni a rischio indicati dalla Regione</li><li><b>In Puglia</b> anche nelle scuole e nei locali aperti al pubblico: interrati, seminterrati e piani terra*</li></ul><p><b>Ogni quanto</b></p><ul><li>La misura dura <b>un anno intero</b></li><li>Si ripete ogni <b>8 anni</b></li><li><b>Prima</b>, se si fanno lavori a fondamenta, piano terra o isolamento termico</li></ul><p><b>Se supera 300</b></p><ul><li>Si chiama un esperto e si fanno i lavori <b>entro 2 anni</b></li><li>Si misura <b>di nuovo</b> dopo i lavori</li><li>Poi si ricontrolla ogni <b>4 anni</b></li></ul><p>*Esclusi i piani terra fino a 20 m² ben ventilati. Negli edifici del Comune l’obbligo è del dirigente o datore di lavoro dell’ente.</p><p class=\"nota\"><b>In breve.</b> Quando va misurato il radon? Ci sono due regole che si sommano: una nazionale e una della Puglia. Dove è obbligatorio misurare? Per la norma nazionale non conta se il locale è un negozio, un ufficio o un archivio: conta che sia un luogo di lavoro e dove si trova.</p><p class=\"nota\"><b>Esempio.</b> Un negozio al piano terra ha misurato nel 2021: centottanta, tutto bene. Nel 2024 il proprietario rifà il pavimento e mette i vetri isolanti. Non aspetta il 2029: misura di nuovo subito, perché con quei lavori l’aria della stanza è cambiata.</p>",
+     "ricorda": [
+      "Locali sotterranei: sempre",
+      "Seminterrati e piani terra: nei Comuni a rischio indicati dalla Regione",
+      "In Puglia anche nelle scuole e nei locali aperti al pubblico: interrati, seminterrati e piani terra*"
+     ]
+    },
+    {
+     "titolo": "Amianto: che cosa fa al corpo",
+     "sintesi": "Un contatto breve ha un rischio molto basso, ma non esiste una quantità sicuramente innocua",
+     "html": "<p><b>Nel breve periodo</b></p><ul><li>Di solito non si sente <b>niente</b></li><li>Le fibre sono così sottili che <b>non si vedono</b></li><li>Alcune restano nei polmoni per anni</li></ul><p><b>Nel lungo periodo</b></p><ul><li><b>Asbestosi:</b> il polmone si riempie di cicatrici</li><li><b>Tumore al polmone:</b> molto più probabile se si fuma</li><li><b>Mesotelioma:</b> anche dopo 30 o 40 anni</li></ul><p><b>Se pensi di averlo respirato</b></p><ul><li>Esci e non scuotere i vestiti</li><li>Avvisa subito il responsabile</li><li>Parlane con il medico</li></ul><p>Intero e in buono stato, se nessuno lo tocca, libera poche fibre o nessuna: non forare, non spezzare, non spazzare.</p><p class=\"nota\"><b>In breve.</b> L’amianto è un materiale fatto di fibre. Finché è intero e nessuno lo tocca, resta lì. Il problema comincia quando si rompe. Che cosa succede nel corpo? Le fibre di amianto sono così sottili che non si vedono. Quando si respirano, le più piccole arrivano in fondo ai polmoni.</p><p class=\"nota\"><b>Esempio.</b> Un operaio deve fissare una mensola in un vecchio garage e fora una lastra grigia. Esce una polvere sottile. Si ferma dopo il primo buco, esce, chiude la porta e chiama il responsabile. La mensola può aspettare.</p>",
+     "ricorda": [
+      "Di solito non si sente niente",
+      "Le fibre sono così sottili che non si vedono",
+      "Alcune restano nei polmoni per anni"
+     ]
+    },
+    {
+     "titolo": "Legionella: dove cresce, che cosa provoca, che cosa fare",
+     "sintesi": "È un batterio dell’acqua: il pericolo nasce dall’impianto dell’edificio",
+     "html": "<p><b>Dove cresce</b></p><ul><li>Acqua tra <b>20 e 50 gradi</b></li><li>Acqua ferma, calcare e ruggine</li><li>Docce, boiler, serbatoi, fontane</li></ul><p><b>Che cosa provoca</b></p><ul><li>Si prende <b>respirando goccioline</b>, non bevendo</li><li>Forma leggera: come un’influenza, dopo 1-2 giorni</li><li>Forma grave: <b>polmonite</b>, dopo 2-10 giorni</li></ul><p><b>Che cosa fare</b></p><ul><li>L’ente controlla e pulisce l’impianto</li><li>Tu segnali docce incrostate e bagni chiusi da tempo</li><li>Febbre e tosse dopo un posto a rischio? <b>Dillo al medico</b></li></ul><p>Rischiano di più gli anziani, chi fuma, chi ha malattie croniche e chi ha difese basse.</p><p class=\"nota\"><b>In breve.</b> Perché ne parliamo qui e non solo nei rischi biologici? La legionella è un agente biologico, quindi vale il Titolo X. Ma il pericolo nasce dall’edificio, cioè dal suo impianto dell’acqua. Si moltiplica tra i venti e i cinquanta gradi circa. Le piacciono il calcare, la ruggine e i tubi dove l’acqua resta ferma.</p><p class=\"nota\"><b>Esempio.</b> Riapre una palestra comunale rimasta chiusa tutta l’estate. Un volontario vuole farsi la doccia. Il referente lo ferma: prima l’impianto va controllato e l’acqua va fatta scorrere da chi è incaricato.</p>",
+     "ricorda": [
+      "Acqua tra 20 e 50 gradi",
+      "Acqua ferma, calcare e ruggine",
+      "Docce, boiler, serbatoi, fontane"
+     ]
+    },
+    {
      "titolo": "Scale portatili e piccoli lavori in altezza",
      "sintesi": "Prima di salire · Mentre sei sopra · Mai",
      "html": "<ul><li><b>Prima di salire</b>: Scala integra, piedini antiscivolo, appoggio stabile, giusta altezza</li><li><b>Mentre sei sopra</b>: Mani libere · tre punti di appoggio · non sporgersi · non salire sugli ultimi gradini</li><li><b>Mai</b>: Sedie, sgabelli con rotelle, tavoli, scatoloni al posto della scala</li><li><b>Oltre i 2 metri</b>: È «lavoro in quota»: servono valutazione, attrezzature e formazione specifiche</li></ul><p class=\"nota\"><b>In breve.</b> Nei cantieri sono la prima causa di morte. Ma anche fuori dai cantieri le scale portatili sono fonte di moltissimi infortuni, anche gravi, perché una caduta da un metro e mezzo, battendo la testa o atterrando male, può avere conseguenze serie.</p><p class=\"nota\"><b>Esempio.</b> Marco, operatore volontario, deve appendere un festone. La scala è in magazzino, e una sedia è lì vicino. Marco non sale sulla sedia: chiede chi è autorizzato a usare la scala, e intanto regge il festone da terra.</p>",
@@ -1381,8 +1436,8 @@ window.TEORIA = {
     },
     {
      "titolo": "La scala portatile: le regole",
-     "sintesi": "Mentre sei sulla scala",
-     "html": "<ul><li>Scala integra, piedini antiscivolo, blocco funzionante</li><li>Appoggio stabile e in piano, mai su scatole o tavoli</li><li>Altezza giusta: niente ultimi gradini</li><li>Scala appoggiata: piede distante un quarto della lunghezza</li><li><b>Mentre sei sulla scala</b>: Se puoi, fatti tenere la scala da un collega</li><li>Viso verso i gradini, in salita e in discesa</li><li>Mani libere: attrezzi in borsa o in cintura</li><li>Sempre tre punti di appoggio</li><li>Non sporgerti: scendi e sposta la scala</li><li>Non salire sugli ultimi gradini</li><li>Lontano dalle porte che possono aprirsi</li><li>Scarpe chiuse con suola antiscivolo</li></ul><p class=\"nota\"><b>In breve.</b> Mai usare sedie, soprattutto se hanno le rotelle, sgabelli instabili, tavoli, scatoloni, secchi rovesciati, al posto di una scala. Il lavoro sopra i due metri è un’altra cosa. Possono capitare lavori in altezza veri e propri, come potare alberi, salire sui tetti o montare strutture alte.</p><p class=\"nota\"><b>Esempio.</b> Per prendere un faldone in archivio con la scala bisogna seguire alcune regole. Controllare la scala e i piedini. Salire con le mani libere, facendosi passare i faldoni da un collega o portandone pochi alla volta. Non sporgersi, e spostare la scala quando serve. E il Comune deve fornire una scala adatta, possibilmente con piattaforma e mancorrente, e dare queste istruzioni prima di farla usare.</p>",
+     "sintesi": "Prima di salire · Mentre sei sulla scala",
+     "html": "<p><b>Prima di salire</b></p><ul><li>Scala integra, piedini antiscivolo, blocco funzionante</li><li>Appoggio stabile e in piano, mai su scatole o tavoli</li><li>Altezza giusta: niente ultimi gradini</li><li>Scala appoggiata: piede distante un quarto della lunghezza</li><li>Se puoi, fatti tenere la scala da un collega</li></ul><p><b>Mentre sei sulla scala</b></p><ul><li>Viso verso i gradini, in salita e in discesa</li><li>Mani libere: attrezzi in borsa o in cintura</li><li>Sempre tre punti di appoggio</li><li>Non sporgerti: scendi e sposta la scala</li><li>Non salire sugli ultimi gradini</li><li>Lontano dalle porte che possono aprirsi</li><li>Scarpe chiuse con suola antiscivolo</li></ul><p class=\"nota\"><b>In breve.</b> Mai usare sedie, soprattutto se hanno le rotelle, sgabelli instabili, tavoli, scatoloni, secchi rovesciati, al posto di una scala. Una domanda che fanno in tanti: se lavoro sulla scala vicino a una porta, posso chiuderla a chiave? No, se dentro c’è qualcuno, voi compresi.</p><p class=\"nota\"><b>Esempio.</b> Per prendere un faldone in archivio con la scala bisogna seguire alcune regole. Controllare la scala e i piedini. Salire con le mani libere, facendosi passare i faldoni da un collega o portandone pochi alla volta. Non sporgersi, e spostare la scala quando serve. E il Comune deve fornire una scala adatta, possibilmente con piattaforma e mancorrente, e dare queste istruzioni prima di farla usare.</p>",
      "ricorda": [
       "Scala integra, piedini antiscivolo, blocco funzionante",
       "Appoggio stabile e in piano, mai su scatole o tavoli",
@@ -1470,6 +1525,15 @@ window.TEORIA = {
      ]
     },
     {
+     "titolo": "Chili sulla base della schiena: la tabella",
+     "sintesi": "Stime per un uomo di 75 kg, alto 1,75 m · formula: Merryweather e altri, 2009 (archivio CDC-NIOSH)",
+     "html": "<p>Quanti chili arrivano alla base della schiena, secondo la posizione e il peso del pacco.</p><table><thead><tr><th></th><th>Mani vuote</th><th>Pacco da 5 kg</th><th>Pacco da 10 kg</th><th>Pacco da 25 kg</th></tr></thead><tbody><tr><td>In piedi, pacco contro il corpo</td><td>50 kg</td><td>80 kg</td><td>100 kg</td><td>180 kg</td></tr><tr><td>Busto a 45 gradi, pacco a 35 cm</td><td>210 kg</td><td>240 kg</td><td>270 kg</td><td>350 kg</td></tr><tr><td>Busto a 90 gradi, pacco a 50 cm</td><td>270 kg</td><td>310 kg</td><td>350 kg</td><td>470 kg</td></tr></tbody></table><p>INAIL: 350 kg è il limite d’azione, 650 kg il limite massimo. Sono i chili sulla schiena, non quelli del pacco.</p><p class=\"nota\"><b>In breve.</b> Questa è la stessa storia in una tabella. Potete anche fotografarla. In alto c’è il peso del pacco. A sinistra c’è la posizione. In ogni casella ci sono i chili che arrivano alla base della schiena. Leggiamo la prima riga, in piedi con il pacco contro il corpo.</p><p class=\"nota\"><b>Esempio.</b> Giulia deve raccogliere venti giochi sparsi a terra. Invece di piegarsi venti volte, si abbassa sulle ginocchia una volta sola, li mette tutti in una scatola leggera e si rialza con la scatola vicina al corpo.</p>",
+     "ricorda": [
+      "Con lo stesso pacco, chinarsi moltiplica i chili sulla schiena",
+      "Pacco da 10 kg: 100 kg in piedi, 350 kg con il busto a 90 gradi"
+     ]
+    },
+    {
      "titolo": "Sollevare carichi: i quattro fattori di rischio",
      "sintesi": "",
      "html": "<ul><li><b>Il carico:</b> pesante, ingombrante, instabile, difficile da afferrare</li><li><b>Lo sforzo:</b> eccessivo, con torsioni o movimenti bruschi</li><li><b>L’ambiente:</b> poco spazio, pavimento scivoloso, dislivelli, temperatura</li><li><b>L’organizzazione:</b> sforzi troppo frequenti, poche pause, ritmi imposti</li></ul><p class=\"nota\"><b>In breve.</b> Il datore di lavoro deve adottare le misure organizzative necessarie o ricorrere ai mezzi appropriati, in particolare attrezzature meccaniche, per evitare la necessità di una movimentazione manuale dei carichi. Quando non è possibile evitarla, deve valutare il rischio e adottare misure per ridurlo.</p>",
@@ -1500,6 +1564,35 @@ window.TEORIA = {
      ]
     },
     {
+     "titolo": "Microclima: le sei cose che contano",
+     "sintesi": "Umidità · Aria in movimento · Calore delle superfici",
+     "html": "<ul><li><b>Temperatura</b> dell’aria</li><li><b>Umidità</b>: se è alta, il sudore non evapora</li><li><b>Aria in movimento</b>: vento, ventilatori, correnti</li><li><b>Calore delle superfici</b>: sole, vetri, asfalto, forni</li><li><b>Quanto ti muovi</b>: più lavori di muscoli, più ti scaldi</li><li><b>Come sei vestito</b>, DPI compresi</li></ul><p class=\"nota\"><b>In breve.</b> Quando diciamo «qui si sta male», pensiamo subito al termometro. Ma la temperatura è solo una delle sei cose che contano. La seconda è l’umidità. Se l’aria è già piena d’acqua, il sudore non evapora e non ci rinfresca. Trenta gradi asciutti si sopportano, trenta gradi umidi molto meno.</p><p class=\"nota\"><b>Esempio.</b> In un ufficio Marta ha freddo e Paolo ha caldo. Marta è seduta sotto la bocchetta dell’aria, Paolo sposta faldoni. Girano la bocchetta e scambiano due scrivanie. Il termostato non l’ha toccato nessuno.</p>",
+     "ricorda": [
+      "Temperatura dell’aria",
+      "Umidità: se è alta, il sudore non evapora",
+      "Aria in movimento: vento, ventilatori, correnti"
+     ]
+    },
+    {
+     "titolo": "Benessere, disagio, stress termico",
+     "sintesi": "",
+     "html": "<table><thead><tr><th></th><th>Che cosa senti</th><th>Che cosa fa il corpo</th><th>Che cosa si fa</th></tr></thead><tbody><tr><td>Benessere</td><td>Né caldo né freddo</td><td>Resta a 37 gradi senza fatica</td><td>Si mantiene così</td></tr><tr><td>Disagio</td><td>Sei scomodo, stanco, distratto</td><td>Ci riesce, ma si deve impegnare</td><td>Si regolano aria, vestiti e pause</td></tr><tr><td>Stress termico (distress)</td><td>Cuore veloce, molto sudore, nausea, mal di testa</td><td>È al limite: la temperatura interna supera i 38 gradi</td><td>Ci si ferma, ci si raffredda, si chiede aiuto</td></tr><tr><td>Colpo di calore</td><td>Confusione, svenimento, a volte la pelle non suda più</td><td>Non ce la fa: oltre 40 gradi</td><td>112, e intanto si raffredda la persona</td></tr></tbody></table><p class=\"nota\"><b>In breve.</b> Usiamo spesso la stessa frase, «che caldo», per situazioni molto diverse. Qui le mettiamo in ordine, dalla più leggera alla più grave. Il benessere, che trovate scritto anche comfort termico: non sentiamo né caldo né freddo, e non ci pensiamo. Il disagio: siamo scomodi.</p><p class=\"nota\"><b>Esempio.</b> Durante una passeggiata di luglio Giulia vede che un compagno ride meno e risponde a monosillabi. Propone una sosta all’ombra. Lui dice che sta bene. Dopo dieci minuti e un bicchiere d’acqua ammette che gli girava la testa.</p>",
+     "ricorda": [
+      "Benessere: Né caldo né freddo",
+      "Disagio: Sei scomodo, stanco, distratto",
+      "Stress termico (distress): Cuore veloce, molto sudore, nausea, mal di testa"
+     ]
+    },
+    {
+     "titolo": "Acclimatazione: abituarsi al caldo, giorno per giorno",
+     "sintesi": "Chi è nuovo · Chi è esperto",
+     "html": "<p>Quanta parte del lavoro si fa al caldo, giorno per giorno.</p><p><b>Chi è nuovo, o manca da molto tempo</b></p><ul><li><b>Giorno 1</b>: 20%</li><li><b>Giorno 2</b>: 40%</li><li><b>Giorno 3</b>: 60%</li><li><b>Giorno 4</b>: 80%</li><li><b>Giorno 5</b>: 100%</li></ul><p><b>Chi è esperto e torna al caldo</b></p><ul><li><b>Giorno 1</b>: 50%</li><li><b>Giorno 2</b>: 60%</li><li><b>Giorno 3</b>: 80%</li><li><b>Giorno 4</b>: 100%</li></ul><p class=\"nota\"><b>In breve.</b> Acclimatazione è una parola difficile per una cosa semplice: abituarsi al caldo. Ma gli servono dai sette ai quattordici giorni, qualcuno di più per chi prende certi farmaci o ha malattie croniche. Ci si abitua un po’ alla volta. Chi è nuovo, o manca da molto tempo, il primo giorno fa il venti per cento del lavoro al caldo.</p><p class=\"nota\"><b>Esempio.</b> Un operaio comincia a luglio in una squadra che taglia l’erba. Il primo giorno il caposquadra gli fa fare due ore al fresco del mattino e poi lo manda a sistemare gli attrezzi. «Domani ne fai quattro». Non è un favore: è la procedura.</p>",
+     "ricorda": [
+      "Chi è nuovo comincia con il 20% del lavoro al caldo e aumenta ogni giorno",
+      "Chi è esperto e torna al caldo riparte dal 50%"
+     ]
+    },
+    {
      "titolo": "Il caldo in Puglia: le regole della Regione",
      "sintesi": "Ordinanza n. 321/2026, valida fino al 15 settembre 2026: ogni estate si legge quella nuova",
      "html": "<ul><li><b>Quando ci si ferma</b>: Dalle 12.30 alle 16, nei giorni in cui la mappa Worklimate segna rischio ALTO</li><li><b>Per quali lavori</b>: Campi, cantieri, cave, consegne in bici: sole a lungo e sforzo intenso</li><li><b>E il Comune?</b>: Gli interventi urgenti si fanno anche allora, ma con le misure di protezione</li><li><b>Orari, acqua e ombra</b>: Si lavora nelle ore fresche, con pause all’ombra e acqua fresca</li><li><b>Mai da soli</b>: Ognuno controlla un compagno: chi sta male spesso non se ne accorge</li><li><b>Chi è più fragile</b>: Il medico competente può dare limiti temporanei</li></ul><p class=\"nota\"><b>In breve.</b> La Puglia, da alcuni anni, scrive regole precise per i giorni più caldi. Quelle di cui parliamo sono dell’estate 2026 e sono scadute il 15 settembre. Ma ogni anno ne esce una nuova, molto simile: a giugno si cerca quella aggiornata. La regola principale è un orario.</p><p class=\"nota\"><b>Esempio.</b> Un giardiniere apre la mappa alle sette: rischio alto. La squadra taglia l’erba fino alle undici, poi sistema gli attrezzi in magazzino, all’ombra. Il prato è finito il giorno dopo. Nessuno si è sentito male.</p>",
@@ -1511,12 +1604,32 @@ window.TEORIA = {
     },
     {
      "titolo": "Caldo: che cosa fare all’aperto d’estate",
-     "sintesi": "Bevi spesso acqua, niente alcolAbiti leggeri e chiari, cappelloCrema solarePause all’ombraLavori pesanti lontano dalle ore più caldeRiconosci i sintomi",
+     "sintesi": "",
      "html": "<ul><li><b>Bevi spesso</b> acqua, niente alcol</li><li>Abiti <b>leggeri e chiari</b>, cappello</li><li><b>Crema solare</b></li><li><b>Pause all’ombra</b></li><li>Lavori pesanti <b>lontano dalle ore più calde</b></li><li>Riconosci i <b>sintomi</b>: ombra, acqua fresca, 112</li><li>Attenzione alle <b>persone fragili</b></li></ul><p class=\"nota\"><b>In breve.</b> Che cosa dovete fare voi, nelle attività all’aperto d’estate? Anche il freddo è un rischio, soprattutto per chi opera all’aperto in inverno, come gli operatori volontari o gli operatori di strada.</p>",
      "ricorda": [
       "Bevi spesso acqua, niente alcol",
       "Abiti leggeri e chiari, cappello",
       "Pause all’ombra"
+     ]
+    },
+    {
+     "titolo": "Il freddo: che cosa succede e che cosa fare",
+     "sintesi": "",
+     "html": "<ul><li><b>Mani e piedi</b> si raffreddano per primi</li><li><b>Brividi</b>: il corpo ti sta avvisando</li><li>Vestiti <b>a strati e asciutti</b></li><li><b>Guanti, cappello, scarpe</b> chiuse</li><li><b>Pause al caldo</b> e una bevanda calda</li><li>Attenzione al <b>ghiaccio</b> e al vento</li><li>Confuso, parla a scatti, inciampa: <b>112</b></li></ul><p class=\"nota\"><b>In breve.</b> Del freddo si parla poco, ma fa male anche lui. Il corpo, per proteggere cuore e cervello, manda meno sangue alle estremità. Per questo mani e piedi si raffreddano per primi. E con le mani fredde si perde precisione: si lascia cadere un attrezzo, si sbaglia una presa.</p><p class=\"nota\"><b>Esempio.</b> A gennaio Marco porta la spesa a domicilio e trova una signora seduta in cucina con il cappotto, lenta nel rispondere. La stufa è spenta. Non le fa la predica: la copre, chiama il 112 e avvisa il responsabile.</p>",
+     "ricorda": [
+      "Mani e piedi si raffreddano per primi",
+      "Brividi: il corpo ti sta avvisando",
+      "Vestiti a strati e asciutti"
+     ]
+    },
+    {
+     "titolo": "Quanti gradi in ufficio? Inverno ed estate",
+     "sintesi": "",
+     "html": "<table><thead><tr><th></th><th>Inverno</th><th>Estate</th></tr></thead><tbody><tr><td>Che cosa dice il Testo Unico</td><td>Temperatura adatta al lavoro: non dà numeri</td><td>Temperatura adatta al lavoro: non dà numeri</td></tr><tr><td>Regola sugli impianti</td><td>Riscaldamento: non oltre 20 gradi, 2 di tolleranza</td><td>Climatizzatore: non sotto 26 gradi, 2 di tolleranza</td></tr><tr><td>Consiglio INAIL</td><td>Tra 18 e 22 gradi</td><td>Non più di 7 gradi di differenza con fuori</td></tr><tr><td>Umidità</td><td>Tra 40 e 60%</td><td>Tra 40 e 60%</td></tr><tr><td>Aria</td><td>Niente correnti fredde</td><td>Niente getto freddo addosso</td></tr></tbody></table><p class=\"nota\"><b>In breve.</b> Il Testo Unico non dà un numero. Dice che la temperatura deve essere adatta alle persone e al tipo di lavoro. I numeri che si sentono in giro vengono da un’altra regola, quella sugli impianti, nata per risparmiare energia. D’inverno il riscaldamento non può andare oltre i venti gradi, con due di tolleranza.</p><p class=\"nota\"><b>Esempio.</b> All’ufficio tecnico il climatizzatore era fisso a diciannove gradi, e tre persone su cinque lavoravano con la felpa ad agosto. Lo portano a ventisei e abbassano le tende. Nessuno ha più la felpa, e nessuno ha caldo.</p>",
+     "ricorda": [
+      "Che cosa dice il Testo Unico: Temperatura adatta al lavoro: non dà numeri",
+      "Regola sugli impianti: Riscaldamento: non oltre 20 gradi, 2 di tolleranza",
+      "Consiglio INAIL: Tra 18 e 22 gradi"
      ]
     },
     {
@@ -1564,7 +1677,7 @@ window.TEORIA = {
   {
    "titolo": "7. Chimici, biologici e DPI",
    "icona": "🧪",
-   "descrizione": "Rischio chimico e biologico, alcol, alimenti, DPI, attrezzature e guida",
+   "descrizione": "Rischio chimico e biologico, alcol, alimenti e dispositivi di protezione",
    "test": "test.html?u=7",
    "schede": [
     {
@@ -1620,7 +1733,7 @@ window.TEORIA = {
     {
      "titolo": "Rischio biologico: dove si incontra",
      "sintesi": "",
-     "html": "<ul><li><b>Assistenza</b> a persone malate, anziane, con disabilità</li><li><b>Servizi per l’infanzia:</b> pannolini e malattie dei bambini</li><li><b>All’aperto:</b> terra, acqua stagnante, rifiuti, animali, zecche</li><li><b>Visite a domicilio</b> in case poco igieniche o con animali</li><li><b>Archivi e biblioteche</b> con carta umida e muffe</li><li><b>Mense</b> e attività con gli alimenti</li></ul><p class=\"nota\"><b>In breve.</b> Dove si può incontrare il rischio biologico?</p><p class=\"nota\"><b>Esempio.</b> Un’anziana ha un forte raffreddore e starnutisce vicino a Marco. Lui le passa un fazzoletto, apre la finestra e si lava le mani prima di servire la merenda agli altri.</p>",
+     "html": "<ul><li><b>Assistenza</b> a persone malate, anziane, con disabilità</li><li><b>Servizi per l’infanzia:</b> pannolini e malattie dei bambini</li><li><b>All’aperto:</b> terra, acqua stagnante, rifiuti, animali, zecche</li><li><b>Visite a domicilio</b> in case poco igieniche o con animali</li><li><b>Archivi e biblioteche</b> con carta umida e muffe</li><li><b>Mense</b> e attività con gli alimenti</li></ul><p class=\"nota\"><b>In breve.</b> Dove si può incontrare il rischio biologico? Ricordate anche la legionella, che abbiamo visto con il radon e l’amianto. È un batterio, quindi è un rischio biologico: si trova nell’acqua tiepida e ferma e si prende respirando le goccioline.</p><p class=\"nota\"><b>Esempio.</b> Un’anziana ha un forte raffreddore e starnutisce vicino a Marco. Lui le passa un fazzoletto, apre la finestra e si lava le mani prima di servire la merenda agli altri.</p>",
      "ricorda": [
       "Assistenza a persone malate, anziane, con disabilità",
       "Servizi per l’infanzia: pannolini e malattie dei bambini",
@@ -1665,16 +1778,6 @@ window.TEORIA = {
       "Guidare per lavoro: Anche con la sola patente B: auto, furgoni, pulmini",
       "Assistere le persone: Lavori sanitari, sociali e socio-sanitari nelle strutture",
       "Insegnare e seguire i bambini: Scuole di ogni grado, nidi, servizi per l’infanzia"
-     ]
-    },
-    {
-     "titolo": "Controlli su alcol e droga: a che punto siamo",
-     "sintesi": "Art. 41, commi 2 e 4-bis, D.Lgs. 81/2008, come modificato dal DL 159/2025",
-     "html": "<p><b>Già in vigore</b></p><ul><li>Li fa solo un medico, mai il capo</li><li>Visita prima o durante il turno, solo nei lavori ad alto rischio</li><li>Serve un <b>motivo ragionevole</b>, non un sospetto a caso</li><li>Al datore di lavoro arriva solo «idoneo» o «non idoneo»</li></ul><p><b>In arrivo</b></p><ul><li>Regole nuove su come e quando si fanno i controlli</li><li>La legge le chiede <b>entro il 31 dicembre 2026</b></li><li>Le scrivono insieme Stato e Regioni</li></ul><p><b>Se non arrivano</b></p><ul><li>Passati 60 giorni, può decidere un <b>decreto dei Ministeri</b></li><li>Intanto valgono le regole attuali</li></ul><p>Al 27 dicembre 2026 l’accordo non risulta approvato, e non è all’ordine del giorno del 29 dicembre.</p><p class=\"nota\"><b>In breve.</b> Su alcol e droga le regole stanno cambiando. I controlli li fa un medico, mai il capo. Dal 2025 c’è una visita in più, prima del turno o durante il turno. Ma solo nei lavori ad alto rischio, e solo se c’è un motivo ragionevole: una persona che barcolla, che parla in modo confuso, che si addormenta alla guida.</p><p class=\"nota\"><b>Esempio.</b> Un preposto vede un collega che si regge male in piedi vicino al carrello elevatore. Non gli annusa il fiato e non fa l’investigatore. Lo ferma, lo fa sedere, avvisa il responsabile. Al resto pensa il medico. Magari non ha bevuto affatto: magari sta male.</p>",
-     "ricorda": [
-      "Li fa solo un medico, mai il capo",
-      "Visita prima o durante il turno, solo nei lavori ad alto rischio",
-      "Serve un motivo ragionevole, non un sospetto a caso"
      ]
     },
     {
@@ -1728,8 +1831,8 @@ window.TEORIA = {
     },
     {
      "titolo": "DPI: gli obblighi di chi li dà e di chi li usa",
-     "sintesi": "Chi li usa",
-     "html": "<ul><li>Li sceglie in base alla valutazione dei rischi</li><li>Li fornisce gratis</li><li>Li mantiene efficienti e puliti</li><li>Li destina a un uso personale</li><li><b>Chi li usa</b>: Informa, forma e, se serve, addestra</li><li>Li usa come gli è stato insegnato</li><li>Ne ha cura e non li modifica</li><li>Li riconsegna secondo le procedure</li><li>Segnala subito ogni difetto</li></ul><p class=\"nota\"><b>In breve.</b> Per gli operatori volontari, le Disposizioni del Dipartimento obbligano l’ente a mettere a disposizione i DPI necessari, e l’operatore volontario deve usarli correttamente. Un DPI funziona solo se è quello giusto.</p><p class=\"nota\"><b>Esempio.</b> Nel magazzino comunale, gli operatori volontari ricevono gilet ad alta visibilità, guanti da lavoro e scarpe con puntale per caricare i materiali di una manifestazione. L’Operatore Locale di Progetto spiega a che cosa serve ciascun dispositivo, verifica le taglie e controlla che vengano indossati. Il giorno in cui la suola di una scarpa si stacca, il volontario lo segnala e la scarpa viene sostituita.</p>",
+     "sintesi": "Il datore di lavoro · Chi li usa",
+     "html": "<p><b>Il datore di lavoro</b></p><ul><li>Li sceglie in base alla valutazione dei rischi</li><li>Li fornisce gratis</li><li>Li mantiene efficienti e puliti</li><li>Li destina a un uso personale</li><li>Informa, forma e, se serve, addestra</li></ul><p><b>Chi li usa</b></p><ul><li>Li usa come gli è stato insegnato</li><li>Ne ha cura e non li modifica</li><li>Li riconsegna secondo le procedure</li><li>Segnala subito ogni difetto</li></ul><p class=\"nota\"><b>In breve.</b> Per gli operatori volontari, le Disposizioni del Dipartimento obbligano l’ente a mettere a disposizione i DPI necessari, e l’operatore volontario deve usarli correttamente. Un DPI funziona solo se è quello giusto.</p><p class=\"nota\"><b>Esempio.</b> Nel magazzino comunale, gli operatori volontari ricevono gilet ad alta visibilità, guanti da lavoro e scarpe con puntale per caricare i materiali di una manifestazione. L’Operatore Locale di Progetto spiega a che cosa serve ciascun dispositivo, verifica le taglie e controlla che vengano indossati. Il giorno in cui la suola di una scarpa si stacca, il volontario lo segnala e la scarpa viene sostituita.</p>",
      "ricorda": [
       "Li sceglie in base alla valutazione dei rischi",
       "Li fornisce gratis",
@@ -1747,16 +1850,6 @@ window.TEORIA = {
      ]
     },
     {
-     "titolo": "Che cosa c’è scritto su un DPI",
-     "sintesi": "",
-     "html": "<table><thead><tr><th>DPI</th><th>La sigla da cercare</th><th>Che cosa vuol dire</th></tr></thead><tbody><tr><td>Guanti contro tagli e abrasioni</td><td>EN 388, con quattro cifre e una lettera</td><td>Nell’ordine: abrasione, taglio, strappo, perforazione. La lettera, da A a F, è il taglio. X: prova non fatta</td></tr><tr><td>Guanti per prodotti chimici</td><td>EN ISO 374-1, Tipo A, B o C</td><td>Il Tipo A resiste a più sostanze, il Tipo C a meno. Le lettere sotto il simbolo dicono quali</td></tr><tr><td>Guanti contro i microrganismi</td><td>EN ISO 374-5</td><td>Batteri e funghi. Proteggono anche dai virus solo se c’è scritto VIRUS</td></tr><tr><td>Mascherine filtranti</td><td>EN 149: FFP1, FFP2, FFP3</td><td>Filtrano almeno l’80, il 94, il 99 per cento. NR: vale per un solo turno</td></tr><tr><td>Scarpe di sicurezza</td><td>EN ISO 20345: S1, S2, S3</td><td>Puntale in tutte. S2 resiste anche all’acqua, S3 anche ai chiodi sotto la suola</td></tr><tr><td>Alta visibilità</td><td>EN ISO 20471, classe 1, 2 o 3</td><td>Classe più alta, più superficie visibile. In strada conta anche la velocità dei veicoli</td></tr></tbody></table><p class=\"nota\"><b>In breve.</b> Su ogni DPI, oltre al marchio CE, c’è una sigla. È il nome della norma tecnica con cui è stato provato, e dice da che cosa protegge. Le mascherine filtranti hanno la sigla FFP. La FFP2 filtra almeno il novantaquattro per cento delle particelle, la FFP3 almeno il novantanove.</p><p class=\"nota\"><b>Esempio.</b> In un’officina arrivano guanti marcati EN 388 con la lettera A, la più bassa per il taglio. Il caporeparto li confronta con la valutazione dei rischi, che per le lamiere chiede almeno la C, e li fa sostituire prima della consegna.</p>",
-     "ricorda": [
-      "Guanti contro tagli e abrasioni: EN 388, con quattro cifre e una lettera",
-      "Guanti per prodotti chimici: EN ISO 374-1, Tipo A, B o C",
-      "Guanti contro i microrganismi: EN ISO 374-5"
-     ]
-    },
-    {
      "titolo": "Quale DPI per quale attività",
      "sintesi": "I casi più frequenti negli uffici e nei servizi del Comune",
      "html": "<table><thead><tr><th>Attività</th><th>DPI tipico</th><th>Attenzione a</th></tr></thead><tbody><tr><td>Igiene e cura della persona</td><td>Guanti monouso in nitrile o vinile</td><td>Cambiarli tra una persona e l’altra; lavarsi le mani dopo</td></tr><tr><td>Raccolta rifiuti, verde</td><td>Guanti antitaglio, calzature chiuse, pinza</td><td>Mai raccogliere a mani nude; siringhe solo con pinza e contenitore</td></tr><tr><td>Pulizie e detergenti</td><td>Guanti per prodotti chimici, occhiali se c’è rischio di schizzi</td><td>Leggere l’etichetta; mai mescolare prodotti</td></tr><tr><td>Archivi e magazzini polverosi</td><td>Facciale filtrante FFP2, guanti</td><td>Indossarlo aderente al viso; sostituirlo se umido o sporco</td></tr><tr><td>Strada, parcheggi, eventi</td><td>Gilet ad alta visibilità</td><td>Chiuso e pulito; visibile anche di giorno</td></tr><tr><td>Cucine e mense</td><td>Guanti anticalore, calzature antiscivolo</td><td>Non usare guanti bagnati vicino al calore</td></tr></tbody></table><p class=\"nota\"><b>In breve.</b> La tabella non sostituisce la valutazione dei rischi della vostra sede, che è l’unico documento che può dirvi quali DPI servono davvero; vi aiuta però a riconoscere le situazioni tipiche e gli errori più comuni. Prima riga: l’igiene e la cura della persona, tipica del settore assistenza.</p><p class=\"nota\"><b>Esempio.</b> In un’impresa di pulizie, un lavoratore usa i guanti in vinile, pensati per lo sporco leggero, per maneggiare un disincrostante acido. Il guanto si deteriora e il prodotto arriva alla pelle. Ogni guanto ha i suoi limiti, scritti nella nota informativa.</p>",
@@ -1765,73 +1858,13 @@ window.TEORIA = {
       "Raccolta rifiuti, verde: Guanti antitaglio, calzature chiuse, pinza",
       "Pulizie e detergenti: Guanti per prodotti chimici, occhiali se c’è rischio di schizzi"
      ]
-    },
-    {
-     "titolo": "Guanti e mascherina: i gesti giusti",
-     "sintesi": "",
-     "html": "<ul><li>Pizzica un guanto all’esterno, vicino al polso</li><li>Sfilalo rovesciandolo e tienilo nell’altra mano</li><li>Infila due dita nude <b>sotto</b> il bordo del secondo guanto</li><li>Sfila anche quello, rovesciandolo sul primo</li><li>Butta tutto nel contenitore giusto</li><li><b>Lavati le mani</b></li><li>Lavati le mani e controlla che sia integra</li><li>Appoggiala su naso, bocca e <b>mento</b></li><li>Passa gli elastici: uno sulla nuca, uno in alto</li><li>Modella il ferretto sul naso con <b>due mani</b></li><li>Soffia: se l’aria esce dai bordi, sistemala</li><li>Con la <b>barba</b> non aderisce e non protegge</li></ul><p class=\"nota\"><b>In breve.</b> Un guanto tolto male sporca le mani, e una mascherina indossata male lascia passare l’aria dai bordi. Per togliere i guanti monouso c’è una regola: la pelle non tocca mai l’esterno del guanto. Il primo si pizzica vicino al polso, si sfila rovesciandolo e si tiene chiuso nell’altra mano.</p><p class=\"nota\"><b>Esempio.</b> In una falegnameria, un operaio porta la mascherina con il ferretto dritto, senza modellarlo. A fine turno ha la polvere di legno intorno al naso: è passata da lì.</p>",
-     "ricorda": [
-      "Pizzica un guanto all’esterno, vicino al polso",
-      "Sfilalo rovesciandolo e tienilo nell’altra mano",
-      "Infila due dita nude sotto il bordo del secondo guanto"
-     ]
-    },
-    {
-     "titolo": "Attrezzature di lavoro e guida di veicoli",
-     "sintesi": "Informazione: non sostituisce la formazione specifica né le abilitazioni per le attrezzature",
-     "html": "<ul><li><b>Attrezzature (artt. 69-71)</b>: Conformi, adatte, mantenute; usate solo da chi è informato, formato e, se serve, addestrato</li><li><b>Attrezzature con abilitazione</b>: Carrelli elevatori, piattaforme, trattori, motoseghe in alcuni contesti: serve formazione specifica (ASR 2025)</li><li><b>Guida di veicoli</b>: Solo se autorizzati (operatori volontari: se previsto dal progetto) · patente idonea · veicolo efficiente · cinture · niente telefono · alcol zero</li><li><b>Assicurazione del mezzo e della persona</b>: Mezzi dell’ente con RC auto; auto propria solo se autorizzata, con le coperture previste</li></ul><p class=\"nota\"><b>In breve.</b> Per attrezzatura di lavoro il Testo Unico intende qualsiasi macchina, apparecchio, utensile o impianto destinato a essere usato durante il lavoro. Comprende il trapano e il decespugliatore, ma anche la scala, il carrello, la fotocopiatrice, il tritadocumenti, l’affettatrice della mensa.</p>",
-     "ricorda": [
-      "Conformi, adatte, mantenute; usate solo da chi è informato, formato e, se serve, addestrato",
-      "Carrelli elevatori, piattaforme, trattori, motoseghe in alcuni contesti: serve formazione specifica (ASR 2025)",
-      "Solo se autorizzati (operatori volontari: se previsto dal progetto) · patente idonea · veicolo efficiente · cinture · niente telefono · alcol zero"
-     ]
-    },
-    {
-     "titolo": "Attrezzature: chi deve fare che cosa",
-     "sintesi": "Artt. 20, 70, 71 e 73, D.Lgs. 81/2008 · Informazione: non sostituisce l’addestramento",
-     "html": "<p><b>Il datore di lavoro</b></p><ul><li>Dà attrezzature a norma e adatte al lavoro</li><li>Le fa installare e usare secondo le istruzioni</li><li>Le fa controllare e riparare, e lo scrive</li><li>Le tiene lontane da chi non le sa usare</li><li>Informa, forma e addestra</li></ul><p><b>Tu</b></p><ul><li>Le usi solo se sei autorizzato e formato</li><li>Segui le istruzioni</li><li>Le guardi prima di cominciare</li><li>Segnali subito guasti e difetti</li><li>Partecipi al corso e all’addestramento</li></ul><p><b>Mai</b></p><ul><li>Togliere ripari e protezioni</li><li>Modificarle da solo</li><li>Usare qualcosa di guasto</li><li>Prestarle a chi non è formato</li></ul><p class=\"nota\"><b>In breve.</b> Il datore di lavoro deve dare attrezzature a norma e adatte. Le fa installare e usare secondo le istruzioni. Le fa controllare e riparare, e tiene traccia dei controlli. Fa in modo che le usi solo chi è capace. E naturalmente informa, forma e addestra. Le usiamo solo se siamo autorizzati e formati.</p><p class=\"nota\"><b>Esempio.</b> La taglierina dell’ufficio non ha più il salvadita. Anna la mette in un cassetto con un biglietto: «Guasta, non usare». E scrive al responsabile. Ci ha messo un minuto.</p>",
-     "ricorda": [
-      "Dà attrezzature a norma e adatte al lavoro",
-      "Le fa installare e usare secondo le istruzioni",
-      "Le fa controllare e riparare, e lo scrive"
-     ]
-    },
-    {
-     "titolo": "Le attrezzature che vogliono il patentino",
-     "sintesi": "Art. 73, comma 5, e Accordo Stato-Regioni del 17 aprile 2025 · Questa lezione non abilita a usarle",
-     "html": "<ul><li><b>Carrelli elevatori</b>: Quelli con il conducente a bordo: il «muletto»</li><li><b>Piattaforme elevabili</b>: I cestelli per lavorare in alto</li><li><b>Gru</b>: A torre, mobili e montate sul camion</li><li><b>Trattori</b>: Agricoli e forestali, anche per il verde</li><li><b>Macchine movimento terra</b>: Escavatori, pale, terne</li><li><b>Pompe per il calcestruzzo</b>: In cantiere</li><li><b>Carriponte</b>: Novità dell’Accordo 2025</li><li><b>Caricatori e raccoglifrutta</b>: Novità dell’Accordo 2025</li></ul><p>La patente di guida <b>non basta</b>. Corso con teoria e pratica, poi aggiornamento ogni 5 anni.</p><p class=\"nota\"><b>In breve.</b> Per alcune attrezzature non basta saperle usare. Ci vuole l’abilitazione: quello che tutti chiamano «patentino». L’elenco è sulla slide. I carrelli elevatori, cioè il muletto. Le piattaforme elevabili, i cestelli. I trattori: attenzione, anche quello usato per il verde pubblico.</p><p class=\"nota\"><b>Esempio.</b> In un magazzino il carrellista è in ferie. «Sali tu, è come una macchina». Il collega sale, gira con il carico alto, e il carrello si ribalta. Non era come una macchina.</p>",
-     "ricorda": [
-      "Carrelli elevatori: Quelli con il conducente a bordo: il «muletto»",
-      "Piattaforme elevabili: I cestelli per lavorare in alto",
-      "Gru: A torre, mobili e montate sul camion"
-     ]
-    },
-    {
-     "titolo": "Alla guida: le nove regole",
-     "sintesi": "",
-     "html": "<ul><li>Guida solo se <b>autorizzato</b></li><li><b>Patente</b> adatta al mezzo ed esperienza sufficiente</li><li>Prima di partire <b>controlla</b> gomme, luci, freni, specchietti</li><li><b>Cinture</b> allacciate, anche dai passeggeri</li><li><b>Niente telefono,</b> nemmeno un messaggio</li><li>Rispetta i <b>limiti</b> e adegua la guida a traffico e meteo</li><li><b>Alcol zero</b> prima e durante il servizio</li><li>Non guidare se sei <b>stanco</b> o prendi farmaci che danno sonno</li><li><b>Carrozzine ancorate</b> secondo le istruzioni</li></ul><p class=\"nota\"><b>In breve.</b> Nel vostro lavoro può capitare di guidare un veicolo del Comune, per accompagnare utenti, consegnare pasti o farmaci, trasportare materiali. La strada è uno degli ambienti più pericolosi: gli incidenti stradali sono una quota rilevante degli infortuni mortali sul lavoro, sia in occasione di lavoro sia in itinere.</p><p class=\"nota\"><b>Esempio.</b> Giulia accompagna anziani alle visite mediche con il pulmino attrezzato del Comune. Prima di iniziare, è stata addestrata sull’uso della pedana elevatrice e sull’ancoraggio delle carrozzine. Una mattina si accorge che una cinghia di ancoraggio della carrozzina è sfilacciata: non parte, lo segnala ad Anna, e l’uscita viene riorganizzata con un altro mezzo.</p>",
-     "ricorda": [
-      "Guida solo se autorizzato",
-      "Patente adatta al mezzo ed esperienza sufficiente",
-      "Prima di partire controlla gomme, luci, freni, specchietti"
-     ]
-    },
-    {
-     "titolo": "Strada e guida: il rischio più sottovalutato",
-     "sintesi": "Gli incidenti stradali sono una quota importante degli infortuni mortali, anche in itinere",
-     "html": "<ul><li><b>Prima di guidare</b>: Patente adatta e autorizzazione; mezzo controllato: luci, gomme, freni</li><li><b>Alla guida</b>: Cintura sempre, anche per i passeggeri; limiti rispettati; niente alcol</li><li><b>Il telefono</b>: Vietato in mano alla guida; il nuovo Codice della strada (L. 177/2024) ha inasprito le sanzioni</li><li><b>Stanchezza e orari</b>: Pause nei viaggi lunghi; percorsi e orari programmati</li><li><b>A piedi</b>: Gilet ad alta visibilità; mai di spalle al traffico; gruppi di bambini in fila, adulti ai lati</li></ul><p class=\"nota\"><b>In breve.</b> Una quota importante degli infortuni mortali, ogni anno, avviene sulla strada: durante la guida per lavoro o nel tragitto tra casa e lavoro, il cosiddetto infortunio in itinere.</p><p class=\"nota\"><b>Esempio.</b> Giulia accompagna con il pulmino del Comune tre ospiti del centro comunale a una visita. Prima di partire controlla che tutti abbiano la cintura allacciata e mette il telefono nel portaoggetti in modalità guida. A metà strada squilla il telefono: è Anna. Giulia non risponde; arrivata al parcheggio la richiama. Anna le dice che va benissimo così.</p>",
-     "ricorda": [
-      "Patente adatta e autorizzazione; mezzo controllato: luci, gomme, freni",
-      "Cintura sempre, anche per i passeggeri; limiti rispettati; niente alcol",
-      "Vietato in mano alla guida; il nuovo Codice della strada (L. 177/2024) ha inasprito le sanzioni"
-     ]
     }
    ]
   },
   {
    "titolo": "8. Rischi psicosociali",
    "icona": "🧠",
-   "descrizione": "Stress, burnout, aggressioni, molestie, comunicazione, persone alterate",
+   "descrizione": "Stress, burnout, mobbing, aggressioni, molestie, comunicazione, persone alterate",
    "test": "test.html?u=8",
    "schede": [
     {
@@ -1856,7 +1889,7 @@ window.TEORIA = {
     },
     {
      "titolo": "Stress: i segnali da riconoscere",
-     "sintesi": "",
+     "sintesi": "Nel corpo · Nella testa · Nel comportamento",
      "html": "<p><b>Nel corpo</b></p><ul><li>Stanchezza che non passa</li><li>Mal di testa, muscoli tesi</li><li>Stomaco e intestino</li><li>Sonno disturbato</li><li>Cuore che corre</li></ul><p><b>Nella testa</b></p><ul><li>Ansia e irritabilità</li><li>Tristezza, senso di impotenza</li><li>Poca concentrazione</li><li>Fatica a decidere</li><li>Pensieri fissi sul lavoro</li></ul><p><b>Nel comportamento</b></p><ul><li>Mi isolo</li><li>Litigo più facilmente</li><li>Più caffè, fumo o alcol</li><li>Mangio troppo o troppo poco</li><li>Rimando tutto</li></ul><p>Un segnale solo può capitare a tutti. Se sono più di uno e durano settimane, parlane.</p><p class=\"nota\"><b>In breve.</b> Come ci si accorge di essere sotto stress? Il corpo lo dice prima di noi. I segnali sono di tre tipi. Nel corpo: stanchezza che non passa nemmeno dopo il fine settimana, mal di testa, muscoli tesi, stomaco in disordine, sonno disturbato, il cuore che corre anche da fermi.</p><p class=\"nota\"><b>Esempio.</b> Marco nota che una compagna di progetto non parla più e sbaglia cose semplici. Non la prende in giro. La invita a fare due passi e le suggerisce di parlarne con l’Operatore Locale di Progetto.</p>",
      "ricorda": [
       "Stanchezza che non passa",
@@ -1895,6 +1928,26 @@ window.TEORIA = {
      ]
     },
     {
+     "titolo": "Burnout: i segnali da non ignorare",
+     "sintesi": "Svuotato · Distaccato · Inutile",
+     "html": "<ul><li><b>Svuotato</b>: anche dopo il riposo sei stanco</li><li><b>Distaccato</b>: le persone diventano «pratiche»</li><li><b>Inutile</b>: «tanto non cambia niente»</li><li>Il <b>corpo</b>: sonno, mal di testa, stomaco</li><li>L’<b>umore</b>: irritabile, cinico, sempre teso</li><li>Il <b>lavoro</b>: più errori, più assenze</li><li>Fuori dal lavoro: ti <b>isoli</b> da tutti</li></ul><p class=\"nota\"><b>In breve.</b> Il burnout non è una malattia, ma un fenomeno legato al lavoro. Bisogna saperlo riconoscere, perché arriva piano e chi ci è dentro è spesso l’ultimo ad accorgersene. I primi tre segnali sono quelli indicati dall’Organizzazione Mondiale della Sanità. Ci si sente svuotati.</p><p class=\"nota\"><b>Esempio.</b> Anna è sempre stata la più paziente dello sportello. Da due mesi risponde senza alzare gli occhi. Una collega non le dice «sei cambiata»: le dice «ti vedo stanca, andiamo a prendere un caffè?». È cominciata da lì.</p>",
+     "ricorda": [
+      "Svuotato: anche dopo il riposo sei stanco",
+      "Distaccato: le persone diventano «pratiche»",
+      "Inutile: «tanto non cambia niente»"
+     ]
+    },
+    {
+     "titolo": "Burnout: come si previene",
+     "sintesi": "Alternare · Staccare davvero",
+     "html": "<ul><li><b>Carichi di lavoro</b> che si riescono a reggere</li><li><b>Compiti chiari</b> e un po’ di autonomia</li><li>Un responsabile che <b>ascolta</b></li><li><b>Incontri di équipe</b> e supervisione</li><li><b>Alternare</b>: non sempre i casi più pesanti</li><li><b>Staccare davvero</b>: pause, ferie, telefono spento</li><li><b>Chiedere aiuto presto</b>, anche al medico</li></ul><p class=\"nota\"><b>In breve.</b> Il burnout si previene, e la prima cosa da dire è questa: non si previene da soli. Dire a una persona «impara a gestire lo stress» e lasciarle il doppio del lavoro non serve. Le prime quattro voci toccano all’organizzazione. Carichi di lavoro che si riescono a reggere.</p><p class=\"nota\"><b>Esempio.</b> In una casa di riposo due operatrici si dimettono nello stesso mese. La direzione non cerca subito le sostitute: chiede a tutti che cosa pesa di più. Risposta: le notti sempre alle stesse persone. Cambiano i turni. L’anno dopo non si dimette nessuno.</p>",
+     "ricorda": [
+      "Carichi di lavoro che si riescono a reggere",
+      "Compiti chiari e un po’ di autonomia",
+      "Un responsabile che ascolta"
+     ]
+    },
+    {
      "titolo": "Quando è l’organizzazione che fa ammalare",
      "sintesi": "",
      "html": "<ul><li><b>Emarginare</b> una persona dal lavoro</li><li><b>Svuotare</b> la sua mansione</li><li>Non darle compiti: <b>inattività forzata</b></li><li>Non darle gli <b>strumenti</b> per lavorare</li><li><b>Trasferirla</b> più volte senza motivo</li><li>Darle a lungo compiti <b>troppo bassi</b> per il suo ruolo</li><li>Darle a lungo compiti <b>eccessivi</b></li><li>Nasconderle in modo sistematico le <b>informazioni</b></li><li>Escluderla dalla <b>formazione</b></li><li><b>Controllarla</b> in modo esasperato</li></ul><p class=\"nota\"><b>In breve.</b> Questo elenco è nel decreto sulle malattie professionali. La legge lo chiama costrittività organizzative: scelte dell’organizzazione che, se durano, possono far ammalare. Sono esempi, non un elenco chiuso. Ma hanno una cosa in comune: si possono dimostrare con documenti.</p>",
@@ -1902,6 +1955,26 @@ window.TEORIA = {
       "Emarginare una persona dal lavoro",
       "Svuotare la sua mansione",
       "Non darle compiti: inattività forzata"
+     ]
+    },
+    {
+     "titolo": "Mobbing: che cos’è e che cosa non è",
+     "sintesi": "",
+     "html": "<table><thead><tr><th></th><th>È mobbing</th><th>Non è mobbing</th></tr></thead><tbody><tr><td>Quante volte</td><td>Si ripete, per mesi</td><td>Un episodio, un litigio</td></tr><tr><td>Contro chi</td><td>Sempre la stessa persona</td><td>Regole e controlli uguali per tutti</td></tr><tr><td>Perché</td><td>Per umiliare, isolare, far andare via</td><td>Per correggere un errore, con rispetto</td></tr><tr><td>Come</td><td>Insulti, silenzi, compiti tolti o inutili</td><td>Un rimprovero motivato, una critica al lavoro</td></tr><tr><td>Che cosa lascia</td><td>Danni alla salute, al lavoro, alla dignità</td><td>Può dispiacere, ma ci si chiarisce</td></tr></tbody></table><p class=\"nota\"><b>In breve.</b> La parola mobbing si usa molto, a volte a sproposito. Questa tabella aiuta a capire quando è quella giusta. Prima riga: si ripete. Gli studiosi parlano di episodi almeno una volta alla settimana e per almeno sei mesi. Non è un cronometro, ma dà l’idea. Seconda: è contro una persona precisa.</p><p class=\"nota\"><b>Esempio.</b> Un impiegato riceve una lettera di richiamo per tre ritardi, con le date. Non è mobbing. Una sua collega, da mesi, trova la scrivania spostata in corridoio ogni volta che va in ferie. Quello sì, merita di essere guardato bene.</p>",
+     "ricorda": [
+      "Quante volte: Si ripete, per mesi",
+      "Contro chi: Sempre la stessa persona",
+      "Perché: Per umiliare, isolare, far andare via"
+     ]
+    },
+    {
+     "titolo": "Mobbing: che cosa fare",
+     "sintesi": "",
+     "html": "<ul><li><b>Non darti la colpa</b></li><li><b>Scrivi</b> fatti, date, luoghi, frasi e testimoni</li><li><b>Conserva</b> mail, messaggi, ordini di servizio</li><li><b>Non rispondere</b> con altre offese</li><li><b>Parlane</b> con una persona di fiducia</li><li>Vai dal <b>medico</b>: se stai male, deve risultare</li><li><b>RLS, sindacato, Comitato unico di garanzia</b></li><li>Se lo <b>vedi</b> succedere, non girarti dall’altra parte</li></ul><p class=\"nota\"><b>In breve.</b> La prima cosa non è un documento, è un pensiero: non è colpa nostra. Un quaderno, con la data, il luogo, le parole esatte, chi era presente. Dopo tre mesi la memoria confonde tutto, il quaderno no. Si conservano le mail, i messaggi, gli ordini di servizio. Solo quelli che ci riguardano, e senza copiare dati di altri.</p><p class=\"nota\"><b>Esempio.</b> Sara porta al RLS un quaderno con undici date. Lui non deve crederle sulla parola: legge, chiede, verifica. In due settimane se ne occupa l’ente.</p>",
+     "ricorda": [
+      "Non darti la colpa",
+      "Scrivi fatti, date, luoghi, frasi e testimoni",
+      "Conserva mail, messaggi, ordini di servizio"
      ]
     },
     {
@@ -2252,12 +2325,12 @@ window.TEORIA = {
     },
     {
      "titolo": "Interferenze nello spazio e nel tempo",
-     "sintesi": "Nel tempo: un rischio lasciato a chi arriva dopo",
-     "html": "<ul><li>Il manutentore sulla scala mentre passano gli utenti</li><li>La lavasciuga nel salone durante il laboratorio dei bambini</li><li><b>Nel tempo: un rischio lasciato a chi arriva dopo</b>: Il decespugliatore vicino all’area giochi aperta</li><li>Il pavimento bagnato dalle pulizie del mattino</li><li>La botola lasciata aperta dal tecnico</li><li>Il quadro elettrico lasciato aperto</li><li>I prodotti chimici dimenticati su un tavolo</li><li>Le transenne tolte la sera da un cantiere</li></ul><p class=\"nota\"><b>In breve.</b> Le interferenze possono avvenire nello spazio o nel tempo.</p>",
+     "sintesi": "Nello spazio: stesso posto, stesso momento · Nel tempo: un rischio lasciato a chi arriva dopo",
+     "html": "<p><b>Nello spazio: stesso posto, stesso momento</b></p><ul><li>Il manutentore sulla scala mentre passano gli utenti</li><li>La lavasciuga nel salone durante il laboratorio dei bambini</li><li>Il decespugliatore vicino all’area giochi aperta</li></ul><p><b>Nel tempo: un rischio lasciato a chi arriva dopo</b></p><ul><li>Il pavimento bagnato dalle pulizie del mattino</li><li>La botola lasciata aperta dal tecnico</li><li>Il quadro elettrico lasciato aperto</li><li>I prodotti chimici dimenticati su un tavolo</li><li>Le transenne tolte la sera da un cantiere</li></ul><p class=\"nota\"><b>In breve.</b> Le interferenze possono avvenire nello spazio o nel tempo.</p>",
      "ricorda": [
       "Il manutentore sulla scala mentre passano gli utenti",
       "La lavasciuga nel salone durante il laboratorio dei bambini",
-      "Nel tempo: un rischio lasciato a chi arriva dopo: Il decespugliatore vicino all’area giochi aperta"
+      "Il decespugliatore vicino all’area giochi aperta"
      ]
     },
     {
@@ -2485,7 +2558,7 @@ window.TEORIA = {
   {
    "titolo": "11. Servizi alla persona",
    "icona": "🤝",
-   "descrizione": "Domicilio, sportello, anziani, spostamenti, volontari accanto agli utenti",
+   "descrizione": "Domicilio, sportello, anziani, spostamenti, uscite e guida, volontari accanto agli utenti",
    "test": "test.html?u=11",
    "schede": [
     {
@@ -2550,8 +2623,8 @@ window.TEORIA = {
     },
     {
      "titolo": "Carico emotivo e ambiti delicati",
-     "sintesi": "Che cosa aiuta · Le regole d’oro",
-     "html": "<ul><li>Stanchezza che non passa</li><li>Distacco emotivo</li><li>Senso di inutilità</li><li>Irritabilità</li><li><b>Che cosa aiuta</b>: Non riuscire a staccare</li><li>Supervisione con un professionista</li><li>Confronto in équipe</li><li>Alternare le attività</li><li>Riconoscere i propri limiti</li><li><b>Le regole d’oro</b>: Chiedere aiuto</li><li>Niente soldi, numero di telefono o indirizzo</li><li>Niente promesse, niente oggetti senza permesso</li><li>Niente incontri fuori servizio, mai soli nelle crisi</li></ul><p class=\"nota\"><b>In breve.</b> Il carico emotivo è forse il rischio più sottovalutato. Il contatto quotidiano con la sofferenza, la malattia, la solitudine, il disagio, a volte con la morte, è impegnativo per chiunque, e lo è ancora di più per chi è giovane e alla prima esperienza.</p><p class=\"nota\"><b>Esempio.</b> Giulia segue persone senza dimora e si affeziona a un utente che le chiede di prestargli dei soldi e il suo numero di telefono. Giulia ne parla con Anna, la responsabile, che le conferma perché le regole del servizio non lo consentono e come rispondere all’utente in modo rispettoso ma fermo.</p>",
+     "sintesi": "I segnali · Che cosa aiuta · Le regole d’oro",
+     "html": "<p><b>I segnali</b></p><ul><li>Stanchezza che non passa</li><li>Distacco emotivo</li><li>Senso di inutilità</li><li>Irritabilità</li><li>Non riuscire a staccare</li></ul><p><b>Che cosa aiuta</b></p><ul><li>Supervisione con un professionista</li><li>Confronto in équipe</li><li>Alternare le attività</li><li>Riconoscere i propri limiti</li><li>Chiedere aiuto</li></ul><p><b>Le regole d’oro</b></p><ul><li>Niente soldi, numero di telefono o indirizzo</li><li>Niente promesse, niente oggetti senza permesso</li><li>Niente incontri fuori servizio, mai soli nelle crisi</li></ul><p class=\"nota\"><b>In breve.</b> Il carico emotivo è forse il rischio più sottovalutato. Il contatto quotidiano con la sofferenza, la malattia, la solitudine, il disagio, a volte con la morte, è impegnativo per chiunque, e lo è ancora di più per chi è giovane e alla prima esperienza.</p><p class=\"nota\"><b>Esempio.</b> Giulia segue persone senza dimora e si affeziona a un utente che le chiede di prestargli dei soldi e il suo numero di telefono. Giulia ne parla con Anna, la responsabile, che le conferma perché le regole del servizio non lo consentono e come rispondere all’utente in modo rispettoso ma fermo.</p>",
      "ricorda": [
       "Stanchezza che non passa",
       "Distacco emotivo",
@@ -2888,7 +2961,7 @@ window.TEORIA = {
     },
     {
      "titolo": "Zecche: prevenire, controllare, togliere",
-     "sintesi": "",
+     "sintesi": "Prima e dopo · Come si toglie · Che cosa non fare",
      "html": "<p><b>Prima e dopo</b></p><ul><li>Pantaloni lunghi chiari, calzini sopra i pantaloni</li><li>Restare sui sentieri, repellente se serve</li><li>A fine attività guardare: ginocchia, inguine, ascelle, dietro le orecchie</li></ul><p><b>Come si toglie</b></p><ul><li>Pinzetta sottile, il più vicino possibile alla pelle</li><li>Tirare piano, con una leggera rotazione</li><li>Disinfettare dopo, e segnare la data</li></ul><p><b>Che cosa non fare</b></p><ul><li>Olio, alcol, benzina, ammoniaca</li><li>Fiammiferi o sigarette</li><li>Schiacciarla o strapparla con le dita</li></ul><p>Nelle settimane dopo: macchia rossa che si allarga o febbre? Dal medico, dicendo della zecca.</p><p class=\"nota\"><b>In breve.</b> Le zecche vivono nell’erba alta, nei boschi, ma anche nei parchi della città. Il morso non fa male, e per questo spesso non ce ne accorgiamo. La prevenzione comincia dai vestiti. Pantaloni lunghi e chiari, così la zecca si vede. Calzini sopra i pantaloni. Si resta sui sentieri.</p><p class=\"nota\"><b>Esempio.</b> Dopo una giornata al parco Marco trova un puntino nero dietro il ginocchio. Non lo gratta e non chiede l’olio. Va dall’addetto al primo soccorso, che ha la pinzetta.</p>",
      "ricorda": [
       "Pantaloni lunghi chiari, calzini sopra i pantaloni",
@@ -2986,12 +3059,12 @@ window.TEORIA = {
     },
     {
      "titolo": "Pericolo grave e immediato: obblighi e significato",
-     "sintesi": "Avvisa subito chi è esposto, con rischio e misure di protezioneSi organizza perché tutti possano smettere e mettersi al sicuroLe tre parole",
-     "html": "<ul><li><b>Avvisa</b> subito chi è esposto, con rischio e misure di protezione</li><li><b>Si organizza</b> perché tutti possano smettere e mettersi al sicuro</li><li><b>Le tre parole</b>: <b>Non chiede</b> di tornare al lavoro finché il pericolo continua</li><li><b>Grave:</b> può causare danni seri alla salute o alla vita</li><li><b>Immediato:</b> sta succedendo adesso, non è un’ipotesi</li><li><b>Inevitabile:</b> non si evita con le misure normali</li></ul><p class=\"nota\"><b>In breve.</b> Che cosa significa «pericolo grave, immediato e inevitabile»? Grave significa che può causare danni seri alla salute o alla vita. Immediato significa che è attuale, imminente, non un rischio futuro o ipotetico. Inevitabile significa che non può essere evitato con le misure ordinarie a disposizione.</p><p class=\"nota\"><b>Esempio.</b> In un’officina, un operaio sente un forte odore di gas proveniente da una tubazione. Non riesce a contattare il capo reparto. Interrompe il lavoro, avvisa i colleghi, apre le finestre senza azionare interruttori elettrici, esce dall’edificio e chiama i soccorsi. Non può subire alcuna conseguenza per aver interrotto il lavoro.</p>",
+     "sintesi": "",
+     "html": "<p><b>Il datore di lavoro</b></p><ul><li><b>Avvisa</b> subito chi è esposto, con rischio e misure di protezione</li><li><b>Si organizza</b> perché tutti possano smettere e mettersi al sicuro</li><li><b>Non chiede</b> di tornare al lavoro finché il pericolo continua</li></ul><p><b>Le tre parole</b></p><ul><li><b>Grave:</b> può causare danni seri alla salute o alla vita</li><li><b>Immediato:</b> sta succedendo adesso, non è un’ipotesi</li><li><b>Inevitabile:</b> non si evita con le misure normali</li></ul><p class=\"nota\"><b>In breve.</b> Che cosa significa «pericolo grave, immediato e inevitabile»? Grave significa che può causare danni seri alla salute o alla vita. Immediato significa che è attuale, imminente, non un rischio futuro o ipotetico. Inevitabile significa che non può essere evitato con le misure ordinarie a disposizione.</p><p class=\"nota\"><b>Esempio.</b> In un’officina, un operaio sente un forte odore di gas proveniente da una tubazione. Non riesce a contattare il capo reparto. Interrompe il lavoro, avvisa i colleghi, apre le finestre senza azionare interruttori elettrici, esce dall’edificio e chiama i soccorsi. Non può subire alcuna conseguenza per aver interrotto il lavoro.</p>",
      "ricorda": [
       "Avvisa subito chi è esposto, con rischio e misure di protezione",
       "Si organizza perché tutti possano smettere e mettersi al sicuro",
-      "Le tre parole: Non chiede di tornare al lavoro finché il pericolo continua"
+      "Non chiede di tornare al lavoro finché il pericolo continua"
      ]
     },
     {
@@ -3114,8 +3187,8 @@ window.TEORIA = {
     },
     {
      "titolo": "Dopo il corso: la formazione ha funzionato?",
-     "sintesi": "Infortuni e mancati infortuni: si confronta prima e dopo il corsoQuestionari ai lavoratori, sui propri comportamentiCheck list: si osserva come si lavora davveroChi, quando e con quale esito",
-     "html": "<ul><li><b>Infortuni e mancati infortuni:</b> si confronta prima e dopo il corso</li><li><b>Questionari</b> ai lavoratori, sui propri comportamenti</li><li><b>Check list:</b> si osserva come si lavora davvero</li><li><b>Chi, quando e con quale esito</b>: Lo strumento si sceglie <b>prima</b>, quando si progetta il corso</li><li>È un <b>obbligo del datore di lavoro</b>: può aiutarlo l’RSPP</li><li>Si fa <b>dopo il corso</b>, mentre si lavora</li><li>L’Accordo <b>non fissa i mesi</b>: il datore decide la data e la scrive</li><li>Oltre 15 lavoratori, se ne parla nella riunione periodica: <b>almeno una volta l’anno</b></li><li>Se non ha funzionato, si corregge e si <b>ripete la formazione</b></li></ul><p class=\"nota\"><b>In breve.</b> Il test di fine corso dice se avete capito. Non dice se poi lavorate davvero in sicurezza. Per questo il datore di lavoro ha un secondo obbligo: controllare, durante il lavoro, se la formazione ha funzionato. L’Accordo dice «a una certa distanza di tempo dal termine del corso», senza un numero di mesi.</p>",
+     "sintesi": "",
+     "html": "<p><b>Gli strumenti: ne basta uno</b></p><ul><li><b>Infortuni e mancati infortuni:</b> si confronta prima e dopo il corso</li><li><b>Questionari</b> ai lavoratori, sui propri comportamenti</li><li><b>Check list:</b> si osserva come si lavora davvero</li><li>Lo strumento si sceglie <b>prima</b>, quando si progetta il corso</li></ul><p><b>Chi, quando e con quale esito</b></p><ul><li>È un <b>obbligo del datore di lavoro</b>: può aiutarlo l’RSPP</li><li>Si fa <b>dopo il corso</b>, mentre si lavora</li><li>L’Accordo <b>non fissa i mesi</b>: il datore decide la data e la scrive</li><li>Oltre 15 lavoratori, se ne parla nella riunione periodica: <b>almeno una volta l’anno</b></li><li>Se non ha funzionato, si corregge e si <b>ripete la formazione</b></li></ul><p class=\"nota\"><b>In breve.</b> Il test di fine corso dice se avete capito. Non dice se poi lavorate davvero in sicurezza. Per questo il datore di lavoro ha un secondo obbligo: controllare, durante il lavoro, se la formazione ha funzionato. L’Accordo dice «a una certa distanza di tempo dal termine del corso», senza un numero di mesi.</p>",
      "ricorda": [
       "Infortuni e mancati infortuni: si confronta prima e dopo il corso",
       "Questionari ai lavoratori, sui propri comportamenti",
@@ -3124,8 +3197,8 @@ window.TEORIA = {
     },
     {
      "titolo": "Come dimostrarlo: le prove da conservare",
-     "sintesi": "Come deve essere",
-     "html": "<ul><li>Il <b>piano</b>: quale corso, chi controlla, quando e come</li><li>Le <b>check list</b> e i <b>questionari</b> compilati</li><li>La <b>tabella</b> di infortuni e mancati infortuni, prima e dopo</li><li>Il <b>verbale</b> della riunione periodica</li><li>Le <b>correzioni</b>: che cosa, chi, entro quando</li><li><b>Come deve essere</b>: Il <b>secondo controllo</b>, dopo la correzione</li><li>Con <b>data, luogo, mansione e firma</b> di chi controlla</li><li>Collegata al <b>corso</b> e ai rischi del DVR</li><li><b>Sincera:</b> riporta anche ciò che non va</li><li>Conservata con gli attestati, <b>facile da trovare</b></li><li><b>Trasparente:</b> i lavoratori sanno del controllo e perché si fa</li></ul><p class=\"nota\"><b>In breve.</b> Fare il controllo non basta: bisogna poterlo dimostrare. L’Accordo non impone un modulo preciso. Però, davanti a un ispettore o a un giudice, quello che non è scritto è difficile da provare. Attenzione alle check list perfette. Dieci schede uguali, tutte compilate lo stesso giorno e senza un solo problema, non convincono nessuno.</p>",
+     "sintesi": "Che cosa si conserva · Come deve essere",
+     "html": "<p><b>Che cosa si conserva</b></p><ul><li>Il <b>piano</b>: quale corso, chi controlla, quando e come</li><li>Le <b>check list</b> e i <b>questionari</b> compilati</li><li>La <b>tabella</b> di infortuni e mancati infortuni, prima e dopo</li><li>Il <b>verbale</b> della riunione periodica</li><li>Le <b>correzioni</b>: che cosa, chi, entro quando</li><li>Il <b>secondo controllo</b>, dopo la correzione</li></ul><p><b>Come deve essere</b></p><ul><li>Con <b>data, luogo, mansione e firma</b> di chi controlla</li><li>Collegata al <b>corso</b> e ai rischi del DVR</li><li><b>Sincera:</b> riporta anche ciò che non va</li><li>Conservata con gli attestati, <b>facile da trovare</b></li><li><b>Trasparente:</b> i lavoratori sanno del controllo e perché si fa</li></ul><p class=\"nota\"><b>In breve.</b> Fare il controllo non basta: bisogna poterlo dimostrare. L’Accordo non impone un modulo preciso. Però, davanti a un ispettore o a un giudice, quello che non è scritto è difficile da provare. Attenzione alle check list perfette. Dieci schede uguali, tutte compilate lo stesso giorno e senza un solo problema, non convincono nessuno.</p>",
      "ricorda": [
       "Il piano: quale corso, chi controlla, quando e come",
       "Le check list e i questionari compilati",
